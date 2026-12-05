@@ -1,0 +1,9 @@
+@import "@coreui/coreui-pro/dist/css/coreui.min.css";
+
+/* Extra Scoped Styles if needed */
+.wrapper {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 1rem;
+}

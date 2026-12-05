@@ -1,0 +1,1062 @@
+[
+  {
+    "file": "src/app/auth/logout/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/careers/apply/[id]/page.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/error.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/dashboard/page.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/knowledge-base/page.tsx",
+    "hooks": 42
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/reports/page.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/roles-permissions/page.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/settings/page.tsx",
+    "hooks": 27
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/tickets/_components/ask-me-tickets-view.tsx",
+    "hooks": 18
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/tickets/_components/create-ticket-form.tsx",
+    "hooks": 9
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/tickets/_components/create-ticket-modal.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/AskMe/tickets/_components/edit-ticket-modal.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/add-asset/_components/add-asset-page-client.tsx",
+    "hooks": 29
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/allocation-returns/page.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/allocation-returns/_components/allocate-asset-modal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/allocation-returns/_components/request-return-modal.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/asset-categories/_components/asset-categories-page-client.tsx",
+    "hooks": 12
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/lost-damage-assets/_components/incident-detail-modal.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/lost-damage-assets/_components/lost-damage-assets-page-client.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/lost-damage-assets/_components/lost-damage-policy-tab.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/AssetManagement/lost-damage-assets/_components/report-incident-modal.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/HRMS/Admin/AttendanceLeave/approval-queue/_components/approval-queue-client.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/AttendanceLeave/leave-manager/_components/leave-manager-client.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/AttendanceLeave/policy-configuration/_components/policy-configuration-client.tsx",
+    "hooks": 31
+  },
+  {
+    "file": "src/app/HRMS/Admin/AttendanceLeave/times-attendance-tracker/reports/_components/attendance-reports-client.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Admin/AttendanceLeave/times-attendance-tracker/_components/times-attendance-tracker-client.tsx",
+    "hooks": 24
+  },
+  {
+    "file": "src/app/HRMS/Admin/dashboard/page.tsx",
+    "hooks": 27
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/document-repository/page.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/document-repository/_components/upload-document-modal.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/employee-directory/page.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/employee-directory/_components/add-employee-modal.tsx",
+    "hooks": 23
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/employee-directory/_components/employee-directory-modals.tsx",
+    "hooks": 25
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/page.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/[recordId]/page.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/_components/extend-probation-modal.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/_components/initiate-confirmation-modal.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/_components/probation-policy-settings-modal.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/probation-management/_components/trigger-review-modal.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/[employeeId]/page.tsx",
+    "hooks": 21
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/assets-tab.tsx",
+    "hooks": 18
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/attendance-tab.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/documents-tab.tsx",
+    "hooks": 25
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/job-details-tab.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/lifecycle-tab.tsx",
+    "hooks": 27
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/profile-management/_components/payroll-tab.tsx",
+    "hooks": 25
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/self-service-requests/page.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeManagement/self-service-requests/_components/RequestReviewModal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/dashboard/page.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/job-openings/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/attendance/[logId]/edit/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/page.tsx",
+    "hooks": 40
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/[leaveId]/edit/page.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/_components/attendance-logs-tab.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/_components/leave-month-calendar.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/my-profile/page.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/my-profile/_components/my-profile-edit-form.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/my-profile/_components/profile-avatar-upload.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/my-tasks/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/my-tasks/[taskId]/page.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]/edit/page.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]/page.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/EmployeeSelfService/performance-hub/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/dashboard/page.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/exit-employees/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/exit-employees/_components/exit-employee-row-actions.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/full-final-settlement/page.tsx",
+    "hooks": 9
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/full-final-settlement/_components/fnf-settlement-row-actions.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/full-final-settlement/_components/process-settlement-modal.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/full-final-settlement/_components/view-settlement-modal.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/templates/create/page.tsx",
+    "hooks": 21
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/templates/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/templates/_components/preview-template-modal.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/templates/_components/use-template-modal.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/_components/clearance-workflow-modal.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/_components/exit-details-form-modal.tsx",
+    "hooks": 19
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/_components/exit-employee-detail-modal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/ExitManagement/_components/initiate-exit-modal.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/candidates/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/candidates/_components/add-candidate-modal.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/candidates/_components/bulk-import-candidates-modal.tsx",
+    "hooks": 12
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/_components/cases-section.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/_components/filters-bar.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/_components/quick-actions.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/_components/stat-cards.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/dashboard/_components/tasks-candidates-section.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/page.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/_components/group-form-preview-panel.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/_components/import-candidates-step.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/_components/notifications-step.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/_components/policies-step.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/create/_components/schedule-date-field.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/onboarding-groups-filters-form.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/_components/onboarding-group-detail-modal.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/_components/onboarding-group-edit-modal.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/groups/_components/onboarding-group-row-actions.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/templates/create/page.tsx",
+    "hooks": 20
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/templates/page.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/templates/_components/import-onboarding-template-modal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/templates/_components/onboarding-template-card.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/HRMS/Admin/Onboarding/templates/_components/template-preview-modal.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/branches/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/branches/_components/branches-client.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/company-profile/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/company-profile/_components/company-profile-client.tsx",
+    "hooks": 28
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/dashboard/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/departments/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/manager-mapping/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/new/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/page.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/[id]/edit/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/reporting-hierarchy/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/roles-permissions/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/add-branch-dialog.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/add-report-modal.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/branch-form-modal.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/config-health.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/cost-center-table.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/dashboard-stat-card.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/department-directory.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/department-donut.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/department-form-modal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/designation-bars.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/designation-form-modal.tsx",
+    "hooks": 9
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/enable-system-access-panel.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/hierarchy-snapshot.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/location-bars.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/manager-mapping-client.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/manager-mapping-table.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/org-chart.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/organization-setup-dashboard-client.tsx",
+    "hooks": 22
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/policy-form.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/privacy-policy-table.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/reporting-hierarchy-client.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/Admin/OrganizationSetup/_components/roles-permissions-view.tsx",
+    "hooks": 19
+  },
+  {
+    "file": "src/app/HRMS/Admin/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Admin/Recruitment/job-openings/page.tsx",
+    "hooks": 30
+  },
+  {
+    "file": "src/app/HRMS/components/EmployeeSidebar.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/components/header/HeaderOverlay.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/components/header/MessagesPanel.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/components/header/MetaChatPanel.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/components/header/NotificationsPanel.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/components/header/ThemePanel.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/HRMS/components/HeaderClient.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/HRMS/components/ProfileMenu.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/components/search/GlobalSearch.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/components/shell-search-field.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/components/shell-table-pagination.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/components/shell-table.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/HRMS/components/Sidebar.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/HRMS/Employee/ask-me/knowledge-base/page.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Employee/ask-me/tickets/page.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Employee/ask-me/_components/employee-ask-me-home.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/HRMS/Employee/Dashboard/CheckInButton.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Employee/Dashboard/DashboardAvatar.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/HRMS/Employee/Dashboard/page.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Employee/job-openings/page.tsx",
+    "hooks": 32
+  },
+  {
+    "file": "src/app/HRMS/Employee/leaves-management/page.tsx",
+    "hooks": 34
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/AssetActions.tsx",
+    "hooks": 16
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/CompanyPoliciesTab.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/document-tab.tsx",
+    "hooks": 14
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/EditBankInfoModal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/EditEmployeeInfoModal.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/EditFieldsModal.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/employee-my-profile-view.tsx",
+    "hooks": 25
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-profile/ResignationForm.tsx",
+    "hooks": 22
+  },
+  {
+    "file": "src/app/HRMS/Employee/my-tasks/page.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Employee/payslips-docs/page.tsx",
+    "hooks": 21
+  },
+  {
+    "file": "src/app/HRMS/Employee/performance-hub/AppraisalTab.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/HRMS/Employee/performance-hub/GiveFeedbackModal.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/app/HRMS/Employee/performance-hub/GoalModal.tsx",
+    "hooks": 13
+  },
+  {
+    "file": "src/app/HRMS/Employee/performance-hub/page.tsx",
+    "hooks": 27
+  },
+  {
+    "file": "src/app/HRMS/Employee/performance-improvement-plan/prototype-reference.tsx",
+    "hooks": 24
+  },
+  {
+    "file": "src/app/HRMS/payroll/page.tsx",
+    "hooks": 19
+  },
+  {
+    "file": "src/app/login/login-form.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/login/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/analytics/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/candidate/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/candidates/create/page.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/RMS/candidates/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/candidates/[details]/page.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/app/RMS/candidates/[details]/[id]/CandidateAssessment.tsx",
+    "hooks": 15
+  },
+  {
+    "file": "src/app/RMS/candidates/[details]/[id]/page.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/RMS/components/analytics/ChatBot.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/RMS/components/analytics/HiringTrendsChart.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/analytics/JobOpeningsStatusChart.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/analytics/PerformanceMetricsTable.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/analytics/PipelineOverviewChart.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/analytics/RecruiterLeaderboardChart.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/candidates/HiringFlowList.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/components/candidates/ScheduleModal.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/components/common/AnalyticsCard.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/AnalyticsCard2.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/ButtonComponent.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/components/common/EditFields.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/filter/CandidatesFilterPanel.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/filter/FilterModal.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/filter/JobFilterPanel.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/common/JobDetails.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/RMS/components/common/SelectionFields.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/RMS/components/common/SuccessModal.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/common/table/DynamicTable.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/ActiveJobPostings.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/CandidatesPipeline.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/InterviewsLevelBreakdown.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/JobStatusOverview.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/QuickActions.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/RecentApplications.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/dashboard/UpcomingInterviews.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/DoList.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/editColumns/Candidates.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/editColumns/CandidatesDetail.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/editColumns/Interviews.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/editColumns/JobOpenings.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/interviews/FeedbackModal.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/interviews/InterviewFeedback.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/AddQuestionModal.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/CandidateJobForm.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/CreateJob.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/CreateTemplate.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/EditCandidate.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/EditJobPosting.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/RMS/components/job-openings/NewJobPosting.tsx",
+    "hooks": 10
+  },
+  {
+    "file": "src/app/RMS/components/JobOpeningCard.tsx",
+    "hooks": 4
+  },
+  {
+    "file": "src/app/RMS/components/JobStatistics.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/Layout/TableToolbar.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/Loader.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/components/Navbar.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/RMS/components/PreviewModal.tsx",
+    "hooks": 5
+  },
+  {
+    "file": "src/app/RMS/components/SearchCustomModel.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/dashboard/page.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/RMS/feedback/apply/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/feedback/apply/[id]/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/feedback/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/interviews/create/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/RMS/interviews/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/interviews/[details]/[id]/page.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/app/RMS/job-openings/[id]/pipeline/page.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/app/subscription/page.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/app/systems/page.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/app/voice-interview/page.tsx",
+    "hooks": 8
+  },
+  {
+    "file": "src/app/_components/SubscriptionForm.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/app/_components/UniversalLoginForm.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/features/auth/AccountWorkspace.tsx",
+    "hooks": 27
+  },
+  {
+    "file": "src/features/claims/ClaimsWorkspace.tsx",
+    "hooks": 22
+  },
+  {
+    "file": "src/features/documents/ResumePreview.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/features/improvement/ImprovementWorkspace.tsx",
+    "hooks": 30
+  },
+  {
+    "file": "src/features/jobs/CandidateRecommendations.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/features/jobs/CustomFieldEditor.tsx",
+    "hooks": 17
+  },
+  {
+    "file": "src/features/jobs/InterviewEmailEditor.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/features/jobs/JobDistribution.tsx",
+    "hooks": 7
+  },
+  {
+    "file": "src/features/jobs/JobWorkspace.tsx",
+    "hooks": 31
+  },
+  {
+    "file": "src/features/jobs/MyInterviewFeedback.tsx",
+    "hooks": 6
+  },
+  {
+    "file": "src/features/jobs/PanelFeedback.tsx",
+    "hooks": 9
+  },
+  {
+    "file": "src/features/jobs/PublicApplicationLink.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/features/jobs/QuestionHistory.tsx",
+    "hooks": 3
+  },
+  {
+    "file": "src/features/jobs/RecruiterDraft.tsx",
+    "hooks": 11
+  },
+  {
+    "file": "src/features/jobs/RecruitmentOperations.tsx",
+    "hooks": 38
+  },
+  {
+    "file": "src/features/jobs/ReviewerPicker.tsx",
+    "hooks": 1
+  },
+  {
+    "file": "src/features/jobs/RoundFeedback.tsx",
+    "hooks": 2
+  },
+  {
+    "file": "src/features/jobs/VoiceInterviewPanel.tsx",
+    "hooks": 10
+  }
+]

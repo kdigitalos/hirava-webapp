@@ -1,0 +1,172 @@
+/* Hirava redesign: frosted surfaces and subtle motion.
+   Loaded by WorkspaceShell after workspace.css, so it can refine those rules.
+
+   Many screens render inline `position:fixed` modals inside their cards. A
+   transform, filter or backdrop-filter on an ancestor turns that ancestor into
+   the modal's containing block, so:
+   - page wrappers (.workspace-canvas and below) never get transform/filter;
+   - backdrop-filter is only applied to top-level cards that do not currently
+     contain a fixed layer, an overlay or an open popover;
+   - hover lift (transform) is only used on small leaf cards;
+   - entrance animations use fill-mode `backwards`, so no transform remains. */
+
+:root {
+  --hv-ease: cubic-bezier(.22, 1, .36, 1);
+  --hv-glass: #ffffffd6;
+  --hv-glass-line: #ffffffb3;
+  --hv-shadow: 0 1px 0 #ffffff inset, 0 10px 30px -12px color-mix(in srgb,var(--ac-deep,#4c1d95) 14.1%,transparent);
+  --hv-shadow-hover: 0 1px 0 #ffffff inset, 0 22px 44px -16px color-mix(in srgb,var(--ac-deep,#4c1d95) 25.1%,transparent);
+}
+
+/* ---------- Shell chrome ---------- */
+.workspace-sidebar {
+  background: #ffffffcc;
+  backdrop-filter: blur(16px) saturate(1.2);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2);
+  box-shadow: 0 1px 0 #ffffff inset, 0 18px 40px -24px color-mix(in srgb,var(--ac-deep,#4c1d95) 20%,transparent);
+}
+.workspace-sidebar nav > a { transition: background .2s, color .2s, transform .25s var(--hv-ease); }
+.workspace-sidebar nav > a:hover { transform: translateX(3px); }
+.workspace-search { transition: box-shadow .25s, border-color .25s; }
+.workspace-search:focus-within { box-shadow: 0 0 0 4px color-mix(in srgb,var(--ac,#7c3aed) 10.2%,transparent); border-color: var(--ac-line,#d9ccfb); }
+
+/* ---------- Frosted surfaces ---------- */
+.workspace-canvas [data-ui=surface],
+.workspace-canvas .record-card,
+.workspace-canvas .rms-data-table,
+.workspace-canvas .rms-form-page,
+.workspace-canvas .employee-profile-card,
+.workspace-canvas .ess-profile-summary,
+.workspace-canvas .workspace-analytics-metric {
+  background: var(--hv-glass) !important;
+  border-color: var(--hv-glass-line) !important;
+  box-shadow: var(--hv-shadow) !important;
+  transition: box-shadow .35s var(--hv-ease), border-color .35s;
+}
+/* Dialog bodies stay solid so form text keeps full contrast. */
+[data-ui=overlay] [data-ui=surface],
+.workspace-canvas [data-ui=overlay] [data-ui=surface] { background: #fff !important; }
+
+.workspace-canvas :is([data-ui=surface], .record-card, .rms-data-table, .rms-form-page, .employee-profile-card, .ess-profile-summary):not([data-ui=surface] *, .record-card *, [data-ui=overlay] *):not(:has(.fixed, [data-ui=overlay], [role=dialog], [aria-modal=true], [aria-expanded=true], [data-state=open], .react-select__menu, .react-datepicker-popper)) {
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+}
+.workspace-canvas :is([data-ui=surface], .record-card, .rms-data-table, .employee-profile-card):not([data-ui=surface] *, .record-card *, [data-ui=overlay] *):hover {
+  box-shadow: var(--hv-shadow-hover) !important;
+  border-color: #ece6fb !important;
+}
+
+/* Small metric cards: frosted and lifted on hover (they never hold modals). */
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-lift) {
+  background: var(--hv-glass);
+  border-color: var(--hv-glass-line);
+  box-shadow: var(--hv-shadow);
+  backdrop-filter: blur(14px) saturate(1.3);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  transition: transform .35s var(--hv-ease), box-shadow .35s var(--hv-ease), border-color .35s;
+}
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-lift):hover {
+  transform: translateY(-3px);
+  box-shadow: var(--hv-shadow-hover);
+}
+.workspace-canvas .module-navigation {
+  background: #ffffffc2;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* ---------- Buttons ---------- */
+.hirava-workspace [data-ui=button],
+.hirava-workspace .record-primary,
+.hirava-workspace .record-secondary,
+.hirava-workspace .workspace-action {
+  transition: transform .25s var(--hv-ease), box-shadow .25s, background-color .2s, background-position .8s ease, border-color .2s, color .2s, filter .2s;
+}
+.hirava-workspace :is([data-ui=button], .record-primary, .record-secondary, .workspace-action):hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+.hirava-workspace :is([data-ui=button], .record-primary, .record-secondary, .workspace-action):active:not(:disabled) {
+  transform: scale(.98);
+}
+.hirava-workspace :is([data-ui=button][data-variant=secondary], .record-secondary):hover:not(:disabled) {
+  box-shadow: 0 8px 18px #1b183214;
+}
+/* Primary: violet gradient with a light sweep on hover (background only, no positioning). */
+[data-ui=button][data-variant=primary],
+.hirava-workspace .record-primary {
+  background:
+    linear-gradient(110deg, transparent 35%, #ffffff47 50%, transparent 65%) no-repeat,
+    linear-gradient(115deg, var(--ui-accent), var(--ui-accent-end)) !important;
+  background-size: 250% 100%, 100% 100% !important;
+  background-position: 160% 0, 0 0 !important;
+  box-shadow: 0 8px 20px -8px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent);
+}
+[data-ui=button][data-variant=primary]:hover:not(:disabled),
+.hirava-workspace .record-primary:hover:not(:disabled) {
+  background-position: -60% 0, 0 0 !important;
+  box-shadow: 0 12px 24px -10px color-mix(in srgb,var(--ac,#7c3aed) 73.3%,transparent);
+}
+
+/* ---------- Tabs ---------- */
+.hirava-workspace [role=tab] { transition: color .25s, border-color .25s, background-color .25s, box-shadow .25s; }
+
+/* ---------- Entrance ---------- */
+.workspace-canvas :is([data-ui=surface], .record-card, .record-metric, .workspace-stat, .module-navigation, .record-hero, .new-page-heading, .hv-rise):not([data-ui=surface] *, .record-card *, [data-ui=overlay] *, .record-aside > *) {
+  animation: hv-rise .6s var(--hv-ease) backwards;
+}
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-rise):nth-child(2) { animation-delay: .05s; }
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-rise):nth-child(3) { animation-delay: .1s; }
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-rise):nth-child(4) { animation-delay: .15s; }
+.workspace-canvas :is(.record-metric, .workspace-stat, .hv-rise):nth-child(n+5) { animation-delay: .2s; }
+.workspace-canvas .record-aside { animation: hv-rise .6s var(--hv-ease) .08s backwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace-sidebar nav > a:hover,
+  .workspace-canvas :is(.record-metric, .workspace-stat, .hv-lift):hover,
+  .hirava-workspace :is([data-ui=button], .record-primary, .record-secondary, .workspace-action):is(:hover, :active) { transform: none; }
+}
+
+/* Module tab bar = prototype .subnav (new screens): no visible module label, tabs only. */
+.workspace-canvas .module-navigation{gap:6px;padding:8px;border:1px solid #e9e5f2;border-radius:14px;background:#ffffffcc}
+.workspace-canvas .module-navigation-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.workspace-canvas .module-navigation nav{gap:6px}
+.workspace-canvas .module-navigation a{font-size:12px;font-weight:600;color:#756b88;padding:8px 12px;border-radius:9px}
+.workspace-canvas .module-navigation a:hover{color:var(--ac,#7c3aed);background:transparent}
+.workspace-canvas .module-navigation a[aria-current]{color:var(--ac,#7c3aed);background:var(--ac-soft-2,#f1eafd);font-weight:600}
+/* Sidebar items stay on one line, as in the prototype. */
+.workspace-sidebar nav{overflow-x:hidden;scrollbar-width:none}
+.workspace-sidebar nav::-webkit-scrollbar{display:none}
+.workspace-sidebar nav>a{white-space:nowrap;min-width:0;gap:10px}
+.workspace-sidebar nav>a>span:not(.workspace-active-dot){flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.workspace-sidebar nav>a .workspace-active-dot{margin-left:0;flex:none}
+/* Top bar = prototype exactly (measured): 40px buttons, 12px corners, 18px icons, 10px gap, 40px profile pill. */
+.workspace-header-tools > div{gap:10px!important}
+.workspace-header-tools > div > :is(button,a)[aria-label]:not([aria-haspopup]){width:40px!important;height:40px!important;padding:0!important;border-radius:12px!important;margin:0!important}
+.workspace-header-tools > div > :is(button,a)[aria-label] svg{width:18px;height:18px}
+.workspace-header-tools [aria-haspopup=menu]{height:40px!important;border-radius:999px!important;padding:3px 10px 3px 3px!important;gap:8px!important;margin:0!important}
+.workspace-header-tools [aria-haspopup=menu] svg{width:16px;height:16px}
+
+/* ---------- Prototype motion (new screens/assets/hv.css + hv.js) ----------
+   The shell is not inside .hv, so the prototype's shell animations are restated here.
+   Keyframes hv-* come from src/styles/hv.css (keyframe names are global). Entrances use
+   fill-mode `backwards`, so no transform is left on an ancestor of inline fixed modals.
+   workspace.css disables all of this under prefers-reduced-motion. */
+@keyframes hv-reveal{from{opacity:0;transform:translateY(16px)}}
+@media (min-width:761px){.workspace-sidebar{animation:hv-slideIn .6s var(--hv-ease) backwards}}
+.workspace-sidebar nav>a{animation:hv-fadeLeft .5s var(--hv-ease) backwards}
+.workspace-sidebar nav>a:nth-child(1){animation-delay:80ms}.workspace-sidebar nav>a:nth-child(2){animation-delay:110ms}.workspace-sidebar nav>a:nth-child(3){animation-delay:140ms}.workspace-sidebar nav>a:nth-child(4){animation-delay:170ms}.workspace-sidebar nav>a:nth-child(5){animation-delay:200ms}.workspace-sidebar nav>a:nth-child(6){animation-delay:230ms}.workspace-sidebar nav>a:nth-child(7){animation-delay:260ms}.workspace-sidebar nav>a:nth-child(8){animation-delay:290ms}.workspace-sidebar nav>a:nth-child(9){animation-delay:320ms}.workspace-sidebar nav>a:nth-child(10){animation-delay:350ms}.workspace-sidebar nav>a:nth-child(11){animation-delay:380ms}.workspace-sidebar nav>a:nth-child(12){animation-delay:410ms}.workspace-sidebar nav>a:nth-child(13){animation-delay:440ms}.workspace-sidebar nav>a:nth-child(14){animation-delay:470ms}.workspace-sidebar nav>a:nth-child(15){animation-delay:500ms}.workspace-sidebar nav>a:nth-child(16){animation-delay:530ms}
+.workspace-active-dot{box-shadow:0 0 0 0 color-mix(in srgb,var(--ac-light,#9a64f4) 40%,transparent);animation:hv-dot 2s infinite}
+.workspace-helper{position:relative;overflow:hidden}
+.workspace-helper::before{content:"";position:absolute;width:90px;height:90px;right:-30px;top:-30px;border-radius:50%;background:radial-gradient(circle,#c4b0fb66,transparent 70%);animation:hv-float 8s ease-in-out infinite;pointer-events:none}
+.workspace-topbar{animation:hv-fadeDown .6s var(--hv-ease) backwards}
+.workspace-search-results{animation:hv-pop .25s var(--hv-ease)}
+.workspace-header-tools .hv-bell-badge{animation:hv-pulse 2s infinite}
+.workspace-header-tools .hv-bell:hover svg{animation:hv-ring .6s}
+.workspace-header-tools [data-ui=overlay]>*{animation:hv-pop .25s var(--hv-ease) backwards}
+/* [data-reveal] cards: .65s rise from 16px, staggered 55ms (capped at 12) like hvAnimate. */
+.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *){animation:hv-reveal .65s var(--hv-ease) backwards}
+.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(2){animation-delay:55ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(3){animation-delay:110ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(4){animation-delay:165ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(5){animation-delay:220ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(6){animation-delay:275ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(7){animation-delay:330ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(8){animation-delay:385ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(9){animation-delay:440ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(10){animation-delay:495ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(11){animation-delay:550ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(12){animation-delay:605ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(13){animation-delay:660ms}.workspace-canvas .hv :is(.card,.ph,.subnav,.tabs,.qa-h,.qa>a,.back,.met):not(.card *,.drawer *,.modal *,[data-ui=overlay] *):nth-child(n+14){animation-delay:660ms}
+/* Table rows: rowIn staggered 40ms (capped at 12), as hvAnimate sets on tbody rows. */
+.workspace-canvas .hv tbody tr:nth-child(2){animation-delay:40ms}.workspace-canvas .hv tbody tr:nth-child(3){animation-delay:80ms}.workspace-canvas .hv tbody tr:nth-child(4){animation-delay:120ms}.workspace-canvas .hv tbody tr:nth-child(5){animation-delay:160ms}.workspace-canvas .hv tbody tr:nth-child(6){animation-delay:200ms}.workspace-canvas .hv tbody tr:nth-child(7){animation-delay:240ms}.workspace-canvas .hv tbody tr:nth-child(8){animation-delay:280ms}.workspace-canvas .hv tbody tr:nth-child(9){animation-delay:320ms}.workspace-canvas .hv tbody tr:nth-child(10){animation-delay:360ms}.workspace-canvas .hv tbody tr:nth-child(11){animation-delay:400ms}.workspace-canvas .hv tbody tr:nth-child(12){animation-delay:440ms}.workspace-canvas .hv tbody tr:nth-child(13){animation-delay:480ms}.workspace-canvas .hv tbody tr:nth-child(n+14){animation-delay:480ms}
+/* Drawer fields: rise staggered 35ms, as hvOpen sets. */
+.hv .open .db>:nth-child(2){animation-delay:35ms}.hv .open .db>:nth-child(3){animation-delay:70ms}.hv .open .db>:nth-child(4){animation-delay:105ms}.hv .open .db>:nth-child(5){animation-delay:140ms}.hv .open .db>:nth-child(6){animation-delay:175ms}.hv .open .db>:nth-child(7){animation-delay:210ms}.hv .open .db>:nth-child(8){animation-delay:245ms}.hv .open .db>:nth-child(9){animation-delay:280ms}.hv .open .db>:nth-child(10){animation-delay:315ms}.hv .open .db>:nth-child(11){animation-delay:350ms}.hv .open .db>:nth-child(12){animation-delay:385ms}.hv .open .db>:nth-child(13){animation-delay:420ms}.hv .open .db>:nth-child(14){animation-delay:455ms}.hv .open .db>:nth-child(15){animation-delay:490ms}.hv .open .db>:nth-child(16){animation-delay:525ms}

@@ -1,0 +1,186 @@
+/* Pure-CSS org-chart connectors (elbow lines drawn with pseudo-elements). */
+
+.tree,
+.tree ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Forest root — lays the top-level roots in a centered row. */
+.tree {
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.tree li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Top-level roots: spacing only, no upward connectors. */
+.tree > li {
+  padding: 0 16px;
+}
+
+/* Nested children container. */
+.tree ul {
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  padding-top: 30px;
+}
+
+/* Vertical line dropping from a parent node down to its children's bus. */
+.tree ul::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 30px;
+  background: var(--org-line, #cbd5e1);
+  transform: translateX(-50%);
+}
+
+/* Child column inside a nested container. */
+.tree ul li {
+  padding: 30px 14px 0 14px;
+}
+
+/* Horizontal bus (top border) + vertical drop (border-left on ::after). */
+.tree ul li::before,
+.tree ul li::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  height: 30px;
+  width: 50%;
+  border-top: 2px solid var(--org-line, #cbd5e1);
+}
+.tree ul li::before {
+  right: 50%;
+}
+.tree ul li::after {
+  left: 50%;
+  border-left: 2px solid var(--org-line, #cbd5e1);
+}
+
+/* Single child: just a straight drop, no horizontal bus. */
+.tree ul li:only-child {
+  padding-top: 30px;
+}
+.tree ul li:only-child::before {
+  display: none;
+}
+.tree ul li:only-child::after {
+  width: 0;
+  border-top: 0 none;
+}
+
+/* Trim the outer half of the bus on the first / last children. */
+.tree ul li:first-child::before {
+  border-top: 0 none;
+}
+.tree ul li:last-child::after {
+  border-top: 0 none;
+}
+
+/* Node cards in the prototype language (new screens design tokens). */
+.tree {
+  --org-line: var(--ac-line,#ddd2fa);
+}
+.node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 176px;
+  padding: 16px 12px 18px;
+  border: 1px solid #ece7f7;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #faf7ff, #fff);
+  box-shadow: 0 3px 18px #33334b08;
+  text-align: center;
+  transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s, border-color .35s, opacity .3s;
+}
+.node:hover {
+  transform: translateY(-3px);
+  border-color: var(--ac-line,#ddd2fa);
+  box-shadow: 0 16px 36px #1b183212;
+}
+.hit { border-color: var(--ac-light,#a78bfa); box-shadow: 0 0 0 4px color-mix(in srgb,var(--ac,#7c3aed) 12.2%,transparent); }
+.over { border-color: var(--purple, #7c3aed); box-shadow: 0 0 0 4px color-mix(in srgb,var(--ac,#7c3aed) 18%,transparent); }
+.dim { opacity: .4; }
+.grab { cursor: grab; }
+.grab:active { cursor: grabbing; }
+.click { cursor: pointer; }
+.photo {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px #1b18321a;
+}
+.name {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 13px;
+  margin-top: 2px;
+}
+.desig {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 10.5px;
+}
+.dept { color: var(--muted, #788195); font-size: 11px; }
+.add,
+.remove {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  transition: transform .2s, background .2s, color .2s;
+}
+.add svg,
+.remove svg { width: 13px; height: 13px; }
+.add {
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: var(--purple, #7c3aed);
+  color: #fff;
+  box-shadow: 0 6px 14px -6px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent);
+}
+.add:hover { transform: translateY(-50%) scale(1.12); background: var(--ac-2,#7033da); }
+.remove {
+  right: -8px;
+  top: -8px;
+  background: #fff;
+  border: 1px solid #fecaca;
+  color: var(--red, #dc2626);
+  box-shadow: 0 2px 6px #1b18320f;
+}
+.remove:hover { background: var(--red, #dc2626); color: #fff; transform: scale(1.1); }
+.count {
+  position: absolute;
+  bottom: -10px;
+  pointer-events: none;
+  font-size: 10px;
+}

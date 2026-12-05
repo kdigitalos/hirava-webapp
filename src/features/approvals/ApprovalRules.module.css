@@ -1,0 +1,15 @@
+/* Approval rule choices in the prototype language (used inside `.hv`, data-page="organization"). */
+.options { display: grid; gap: 8px; }
+.choice { display: flex; gap: 12px; padding: 12px 14px; border: 1px solid #ece8f5; border-radius: 14px; background: #fff; cursor: pointer; transition: border-color .25s, background .25s, box-shadow .25s; }
+.choice:hover { border-color: #d9cdf7; }
+.choice.on { border-color: var(--purple); background: #faf7ff; box-shadow: 0 0 0 1px var(--purple) inset; }
+.choice.locked { cursor: default; }
+.choice input[type="radio"] { width: 15px; height: 15px; margin-top: 2px; accent-color: var(--purple); flex: none; }
+.body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.body > b { font-size: 13px; font-weight: 600; }
+.body > small { font-size: 11.5px; color: var(--muted); }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.flow svg { width: 12px; height: 12px; color: #98a2b3; }
+.extra { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 2px; font-size: 12px; color: #475467; }
+.extra :global(.input) { width: 96px; height: 32px; }
+.reason { width: 260px; }

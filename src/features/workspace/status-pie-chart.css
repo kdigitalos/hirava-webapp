@@ -1,0 +1,9 @@
+.status-pie{width:100%;min-width:0;display:flex;flex-direction:column;gap:16px}
+.status-pie-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px}
+.status-pie-legend button{display:flex;align-items:center;gap:7px;max-width:100%;min-width:0;border:0;background:transparent;padding:5px 0;font:inherit;font-size:12px;line-height:1.5;color:#475467;text-align:left;cursor:pointer}
+.status-pie-legend button[aria-pressed=false]{opacity:.45}
+.status-pie-legend button:focus-visible{outline:2px solid var(--ac,#7c3aed);outline-offset:4px;border-radius:4px}
+.status-pie-swatch{width:10px;height:10px;border-radius:3px;flex-shrink:0}
+.status-pie-count{font-variant-numeric:tabular-nums;color:#667085}
+.status-pie-plot{height:280px;min-width:0;width:100%}
+.status-pie-plot>p{display:flex;align-items:center;justify-content:center;height:100%;margin:0;text-align:center;color:#667085;font-size:13px;padding:20px}

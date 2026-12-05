@@ -1,0 +1,17 @@
+/* Departments & Designations: selectable department rows and auto-fit designation tiles. */
+.row { cursor: pointer; }
+.row:global(.on) td { background: var(--purple-soft); }
+.row:global(.on) td:first-child { box-shadow: inset 3px 0 0 var(--purple); }
+
+.pick { display: flex; align-items: center; gap: 10px; text-align: left; min-width: 0; }
+
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
+.tile { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px; border: 1px solid #f0edf7; border-radius: 14px; background: #fff; min-width: 0; transition: border-color .3s, box-shadow .3s; }
+.tile:hover { border-color: var(--ac-line,#ddd2fa); box-shadow: 0 10px 24px #1b18320d; }
+.tileHead { display: flex; align-items: flex-start; gap: 12px; min-width: 0; }
+.tileHead > div { flex: 1; min-width: 0; }
+.tileHead b { display: block; font-weight: 600; font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tileHead small { display: block; color: var(--muted); font-size: 11.5px; }
+.num { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; flex: none; background: var(--purple-soft); color: var(--purple); font-size: 11.5px; font-weight: 700; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; padding-left: 42px; }
+.tile:hover :global(.act) { opacity: 1; }

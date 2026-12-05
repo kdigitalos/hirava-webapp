@@ -1,0 +1,21 @@
+/* Resume preview dialog in the approved prototype language (new screens/assets/hv.css):
+   violet palette, rounded 20px dialog, dh/df header and footer, prototype buttons. */
+.trigger{color:var(--ac,#7c3aed);cursor:pointer;font-size:inherit;font-weight:600;text-decoration:none;background:none;border:0;padding:0}
+.trigger:hover{text-decoration:underline}
+.dialog{padding:0;border:0;border-radius:20px;width:min(1100px,94vw);max-width:94vw;height:90vh;max-height:90vh;margin:auto;color:#172033;background:#fff;box-shadow:0 30px 70px #1b183233;overflow:hidden;font-family:inherit}
+.dialog[open]{animation:rpIn .4s cubic-bezier(.22,1,.36,1)}
+.dialog::backdrop{background:#10182866;backdrop-filter:blur(3px)}
+.header{padding:16px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #eaebf1;box-sizing:border-box;height:88px}
+.header h2{font-size:16px;margin:0;font-weight:700;letter-spacing:-.2px}
+.header p{font-size:12px;color:#788195;margin:4px 0 0}
+.actions{display:flex;gap:10px;align-items:center}
+.actions a,.actions button{display:inline-flex;align-items:center;border:1px solid #e2e3ed;border-radius:10px;padding:10px 15px;font-size:12px;font-weight:600;cursor:pointer;text-decoration:none;background:#fff;color:#475467;transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s,border-color .2s,color .2s}
+.actions a:hover,.actions button:hover{transform:translateY(-1px);box-shadow:0 8px 18px #1b183214;border-color:#d4cbe9;color:var(--ac,#7c3aed)}
+.actions .download{background:var(--ac,#7c3aed);color:#fff;border-color:var(--ac,#7c3aed);box-shadow:0 8px 20px -8px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent)}
+.actions .download:hover{background:var(--ac-2,#7033da);color:#fff}
+.viewer{display:block;width:100%;height:calc(100% - 140px);border:0;background:#f7f5fc}
+.footer{padding:14px 20px;font-size:12px;color:#788195;border-top:1px solid #eaebf1;background:#fcfbff}
+.footer a{color:var(--ac,#7c3aed);font-weight:600;text-decoration:underline}
+@keyframes rpIn{from{opacity:0;transform:translateY(14px) scale(.97)}}
+@media(prefers-reduced-motion:reduce){.dialog[open]{animation:none}.actions a:hover,.actions button:hover{transform:none}}
+@media(max-width:600px){.header{padding:12px}.header p{display:none}.actions a,.actions button{padding:8px}.footer{padding:10px;font-size:11px}}

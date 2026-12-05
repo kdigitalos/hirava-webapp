@@ -1,0 +1,891 @@
+[
+  {
+    "source": "src/app/auth/logout/page.tsx",
+    "route": "/auth/logout",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/careers/apply/[id]/page.tsx",
+    "route": "/careers/apply/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/HRMS/(aliases)/admin/dashboard/page.tsx",
+    "route": "/HRMS/(aliases)/admin/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/(aliases)/admin/page.tsx",
+    "route": "/HRMS/(aliases)/admin",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/(aliases)/employee/page.tsx",
+    "route": "/HRMS/(aliases)/employee",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/dashboard/page.tsx",
+    "route": "/HRMS/Admin/AskMe/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/knowledge-base/page.tsx",
+    "route": "/HRMS/Admin/AskMe/knowledge-base",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/page.tsx",
+    "route": "/HRMS/Admin/AskMe",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/reports/page.tsx",
+    "route": "/HRMS/Admin/AskMe/reports",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/roles-permissions/page.tsx",
+    "route": "/HRMS/Admin/AskMe/roles-permissions",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/settings/page.tsx",
+    "route": "/HRMS/Admin/AskMe/settings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/tickets/new/page.tsx",
+    "route": "/HRMS/Admin/AskMe/tickets/new",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AskMe/tickets/page.tsx",
+    "route": "/HRMS/Admin/AskMe/tickets",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AssetManagement/add-asset/page.tsx",
+    "route": "/HRMS/Admin/AssetManagement/add-asset",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AssetManagement/allocation-returns/page.tsx",
+    "route": "/HRMS/Admin/AssetManagement/allocation-returns",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AssetManagement/asset-categories/page.tsx",
+    "route": "/HRMS/Admin/AssetManagement/asset-categories",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AssetManagement/lost-damage-assets/page.tsx",
+    "route": "/HRMS/Admin/AssetManagement/lost-damage-assets",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AssetManagement/page.tsx",
+    "route": "/HRMS/Admin/AssetManagement",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/approval-queue/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave/approval-queue",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/leave-manager/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave/leave-manager",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/policy-configuration/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave/policy-configuration",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/times-attendance-tracker/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave/times-attendance-tracker",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/AttendanceLeave/times-attendance-tracker/reports/page.tsx",
+    "route": "/HRMS/Admin/AttendanceLeave/times-attendance-tracker/reports",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/dashboard/page.tsx",
+    "route": "/HRMS/Admin/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/document-repository/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/document-repository",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/employee-directory/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/employee-directory",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/probation-management/[recordId]/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/probation-management/[recordId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/probation-management/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/probation-management",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/profile-management/[employeeId]/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/profile-management/[employeeId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/profile-management/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/profile-management",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeManagement/self-service-requests/page.tsx",
+    "route": "/HRMS/Admin/EmployeeManagement/self-service-requests",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/dashboard/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/job-openings/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/job-openings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/[leaveId]/edit/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/leaves-management/[leaveId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/attendance/[logId]/edit/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/leaves-management/attendance/[logId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/leaves-management/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/leaves-management",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/my-profile/edit/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/my-profile/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/my-profile/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/my-profile",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/my-tasks/[taskId]/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/my-tasks/[taskId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/my-tasks/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/my-tasks",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]/edit/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/payslips-docs/[payslipId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/payslips-docs/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/payslips-docs",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/performance-hub/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/performance-hub",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/performance-improvement-plan/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/performance-improvement-plan",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/EmployeeSelfService/reimbursements-claims/page.tsx",
+    "route": "/HRMS/Admin/EmployeeSelfService/reimbursements-claims",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/ExitManagement/dashboard/page.tsx",
+    "route": "/HRMS/Admin/ExitManagement/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/ExitManagement/exit-employees/page.tsx",
+    "route": "/HRMS/Admin/ExitManagement/exit-employees",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/ExitManagement/full-final-settlement/page.tsx",
+    "route": "/HRMS/Admin/ExitManagement/full-final-settlement",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/ExitManagement/templates/create/page.tsx",
+    "route": "/HRMS/Admin/ExitManagement/templates/create",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/ExitManagement/templates/page.tsx",
+    "route": "/HRMS/Admin/ExitManagement/templates",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/candidates/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/candidates",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/dashboard/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/groups/create/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/groups/create",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/groups/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/groups",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/page.tsx",
+    "route": "/HRMS/Admin/Onboarding",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/templates/create/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/templates/create",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Onboarding/templates/page.tsx",
+    "route": "/HRMS/Admin/Onboarding/templates",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/branches/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/branches",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/company-profile/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/company-profile",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/dashboard/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/departments/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/departments",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/manager-mapping/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/manager-mapping",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/[id]/edit/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/privacy-policy/[id]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/new/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/privacy-policy/new",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/privacy-policy/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/privacy-policy",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/reporting-hierarchy/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/reporting-hierarchy",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/roles-permissions/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/roles-permissions",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/OrganizationSetup/user-access/page.tsx",
+    "route": "/HRMS/Admin/OrganizationSetup/user-access",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/page.tsx",
+    "route": "/HRMS/Admin",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/PartyManagement/page.tsx",
+    "route": "/HRMS/Admin/PartyManagement",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Admin/Recruitment/job-openings/page.tsx",
+    "route": "/HRMS/Admin/Recruitment/job-openings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/dashboard/page.tsx",
+    "route": "/HRMS/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/dashboard/page.tsx",
+    "route": "/HRMS/Employee/ask-me/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/knowledge-base/page.tsx",
+    "route": "/HRMS/Employee/ask-me/knowledge-base",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/page.tsx",
+    "route": "/HRMS/Employee/ask-me",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/reports/page.tsx",
+    "route": "/HRMS/Employee/ask-me/reports",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/roles-permissions/page.tsx",
+    "route": "/HRMS/Employee/ask-me/roles-permissions",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/settings/page.tsx",
+    "route": "/HRMS/Employee/ask-me/settings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/ask-me/tickets/page.tsx",
+    "route": "/HRMS/Employee/ask-me/tickets",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/Dashboard/page.tsx",
+    "route": "/HRMS/Employee/Dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/job-openings/page.tsx",
+    "route": "/HRMS/Employee/job-openings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/leaves-management/[leaveId]/edit/page.tsx",
+    "route": "/HRMS/Employee/leaves-management/[leaveId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/leaves-management/attendance/[logId]/edit/page.tsx",
+    "route": "/HRMS/Employee/leaves-management/attendance/[logId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/leaves-management/page.tsx",
+    "route": "/HRMS/Employee/leaves-management",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/my-profile/edit/page.tsx",
+    "route": "/HRMS/Employee/my-profile/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/my-profile/page.tsx",
+    "route": "/HRMS/Employee/my-profile",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/my-tasks/[taskId]/page.tsx",
+    "route": "/HRMS/Employee/my-tasks/[taskId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/my-tasks/page.tsx",
+    "route": "/HRMS/Employee/my-tasks",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/page.tsx",
+    "route": "/HRMS/Employee",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Redirect only; destination retains design"
+  },
+  {
+    "source": "src/app/HRMS/Employee/payslips-docs/[payslipId]/edit/page.tsx",
+    "route": "/HRMS/Employee/payslips-docs/[payslipId]/edit",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/payslips-docs/[payslipId]/page.tsx",
+    "route": "/HRMS/Employee/payslips-docs/[payslipId]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/payslips-docs/page.tsx",
+    "route": "/HRMS/Employee/payslips-docs",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/performance-hub/page.tsx",
+    "route": "/HRMS/Employee/performance-hub",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/performance-improvement-plan/page.tsx",
+    "route": "/HRMS/Employee/performance-improvement-plan",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/reimbursements-claims/page.tsx",
+    "route": "/HRMS/Employee/reimbursements-claims",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/Employee/team-leave-approvals/page.tsx",
+    "route": "/HRMS/Employee/team-leave-approvals",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/HRMS/payroll/page.tsx",
+    "route": "/HRMS/payroll",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and module layout"
+  },
+  {
+    "source": "src/app/interview-feedback/page.tsx",
+    "route": "/interview-feedback",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/login/page.tsx",
+    "route": "/login",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/page.tsx",
+    "route": "/.",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/analytics/page.tsx",
+    "route": "/RMS/analytics",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidate/apply/[id]/page.tsx",
+    "route": "/RMS/candidate/apply/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidate/apply/page.tsx",
+    "route": "/RMS/candidate/apply",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidate/page.tsx",
+    "route": "/RMS/candidate",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidates/[details]/[id]/page.tsx",
+    "route": "/RMS/candidates/[details]/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidates/[details]/page.tsx",
+    "route": "/RMS/candidates/[details]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidates/create/page.tsx",
+    "route": "/RMS/candidates/create",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/candidates/page.tsx",
+    "route": "/RMS/candidates",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/dashboard/page.tsx",
+    "route": "/RMS/dashboard",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/feedback/apply/[id]/page.tsx",
+    "route": "/RMS/feedback/apply/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/feedback/apply/page.tsx",
+    "route": "/RMS/feedback/apply",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/feedback/page.tsx",
+    "route": "/RMS/feedback",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/interviews/[details]/[id]/page.tsx",
+    "route": "/RMS/interviews/[details]/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/interviews/[details]/page.tsx",
+    "route": "/RMS/interviews/[details]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/interviews/create/page.tsx",
+    "route": "/RMS/interviews/create",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/interviews/page.tsx",
+    "route": "/RMS/interviews",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/job-openings/[id]/page.tsx",
+    "route": "/RMS/job-openings/[id]",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/job-openings/[id]/pipeline/page.tsx",
+    "route": "/RMS/job-openings/[id]/pipeline",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/job-openings/new/page.tsx",
+    "route": "/RMS/job-openings/new",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/job-openings/page.tsx",
+    "route": "/RMS/job-openings",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/RMS/operations/page.tsx",
+    "route": "/RMS/operations",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/subscription/page.tsx",
+    "route": "/subscription",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/systems/page.tsx",
+    "route": "/systems",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  },
+  {
+    "source": "src/app/voice-interview/page.tsx",
+    "route": "/voice-interview",
+    "original_exists": true,
+    "visual_review": "Manual authenticated page review pending",
+    "presentation": "Shared interface primitives and RMS page layouts"
+  }
+]

@@ -1,0 +1,5 @@
+.modeRow { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 14px; }
+.modeChip { display: inline-flex; align-items: center; gap: 4px; background: #ece6fe; color: var(--ac,#7c3aed); padding: 3px 8px; border-radius: 12px; font-size: 10px; font-weight: 600; }
+.recording { margin: 12px 0; }
+.recording video { display: block; width: 100%; max-height: 360px; border-radius: 12px; background: #141033; }
+.recordingMeta { display: flex; align-items: center; gap: 6px; font-size: 11px; color: #758098; margin: 6px 0 0; }

@@ -1,0 +1,36 @@
+/* My Tasks extras the generated hv.css lacks (used next to the prototype classes). */
+
+/* Source cell: small square icon + label. */
+.src { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 12.5px; white-space: nowrap; }
+.src :global(.sq) { width: 30px; height: 30px; border-radius: 9px; }
+.src :global(.sq) svg { width: 15px; height: 15px; }
+
+/* Inline toolbar label ("From Date [date]"). */
+.tl { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #344054; }
+
+/* Task name + description cell. */
+.task { white-space: normal; min-width: 240px; max-width: 420px; }
+.task b { display: block; font-weight: 600; }
+.task small { display: block; color: var(--muted); font-size: 11.5px; margin-top: 3px; line-height: 1.5; }
+
+/* Square checkbox button (Employee task list). */
+.cb { width: 20px; height: 20px; flex: none; display: grid; place-items: center; border-radius: 6px; border: 2px solid #d0d5dd; background: #fff; color: #fff; transition: background .2s, border-color .2s; }
+.cb:hover:not(:disabled) { border-color: var(--purple); }
+.cb[aria-checked="true"] { background: var(--purple); border-color: var(--purple); }
+.cb:disabled { opacity: .5; cursor: not-allowed; }
+.cb svg { width: 12px; height: 12px; }
+
+/* Meta line under a task title (category · date · link). */
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 4px; font-size: 11.5px; color: var(--muted); }
+.meta > span { display: inline-flex; align-items: center; gap: 5px; }
+.meta svg { width: 13px; height: 13px; }
+.meta a { font-weight: 600; color: var(--purple); }
+.meta a:hover { text-decoration: underline; }
+
+/* Rows of the Employee task list: allow wrapped titles. */
+.rows :global(.li .t b) { white-space: normal; }
+.allRow { font-size: 12.5px; font-weight: 600; color: #475467; }
+
+/* Numbered next steps. */
+.steps { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #344054; line-height: 1.6; }
+.flip { transform: rotate(180deg); }

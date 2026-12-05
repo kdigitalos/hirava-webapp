@@ -1,0 +1,43 @@
+/* Tax declarations: what the prototype's tax rules in hv.css (data-page="tax-declarations": .regime, .inv, .fr)
+   do not cover — the column heads and cell labels of the investment rows and a few small pieces. */
+.fieldset { border: 0; padding: 0; margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.stack { display: flex; flex-direction: column; gap: 14px; }
+.lbl { font-size: 12px; font-weight: 600; color: #344054; margin-bottom: 6px; display: block; }
+.regimeBox label { display: flex; align-items: center; }
+.regimeBox input:focus-visible + label { outline: 3px solid #b9a3f3; outline-offset: 2px; }
+.hint { font-size: 12px; color: var(--muted); }
+
+.invHead, .invRow { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.6fr) minmax(0, .8fr) 150px 34px !important; }
+.invHead { display: grid; gap: 10px; padding: 0 12px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; color: var(--head-ink); text-transform: uppercase; }
+.invRow { border: 1px solid #f0edf7; border-radius: 12px; padding: 10px 12px; transition: background .25s, transform .3s var(--ease); margin-top: 0 !important; }
+.invRow:hover { background: #fcfaff; transform: translateX(2px); }
+.invList { display: flex; flex-direction: column; gap: 8px; }
+.cell { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cell :global(.input) { width: 100%; }
+.cellLabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cellHint { font-size: 11px; color: var(--muted); }
+.cellOk { font-size: 11px; color: var(--green); font-weight: 600; }
+.attach { cursor: pointer; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.foot { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 14px; }
+.spacer { flex: 1; }
+.del:hover { background: var(--red-bg) !important; color: var(--red) !important; }
+
+.review { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap: 12px; }
+.fr { display: flex; flex-direction: column; gap: 12px; min-width: 0; margin-top: 0 !important; }
+.frHead { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+.twBox { border: 1px solid #f0eef6; border-radius: 12px; }
+.cellInput { width: 110px; height: 32px !important; }
+.decide { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; margin-top: auto; }
+.decide > :global(.f) { flex: 1 1 220px; }
+
+@media (max-width: 900px) {
+  .invHead { display: none; }
+  .invRow { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .cellLabel { position: static; width: auto; height: auto; overflow: visible; clip: auto; font-size: 11px; font-weight: 600; color: #667085; }
+}
+@media (max-width: 640px) {
+  .regimeBox, .invRow { grid-template-columns: 1fr !important; }
+}
+/* Keep the regime radios focusable (the prototype hides them with display:none). */
+.regimeBox input { display: block !important; position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }

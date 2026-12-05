@@ -1,0 +1,53 @@
+/* Small additions to the prototype CSS (src/styles/hv.css) for the Employee Management
+   directory, document repository and self-service screens. Scoped to this folder. */
+
+/* Field label used as a wrapping <label> so clicking it still focuses the control. */
+.lbl { font-size: 12px; font-weight: 600; color: #344054; }
+.lbl i { color: var(--red, #dc2626); font-style: normal; }
+.opt { margin-left: 4px; font-size: 11px; font-weight: 400; color: #98a2b3; }
+
+/* Avatar with an optional uploaded photo laid over the initials. */
+.photo { position: relative; overflow: hidden; }
+.photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Filter dropdown (listbox) in the table toolbar. */
+.dd { position: relative; }
+.ddBtn { display: inline-flex; align-items: center; justify-content: space-between; gap: 8px; min-width: 150px; cursor: pointer; }
+.ddBtn svg { width: 14px; height: 14px; color: #98a2b3; transition: transform .25s; }
+.ddBtn[aria-expanded=true] { border-color: var(--ac-light,#a78bfa); box-shadow: 0 0 0 4px color-mix(in srgb,var(--ac,#7c3aed) 7.8%,transparent); }
+.ddBtn[aria-expanded=true] svg { transform: rotate(180deg); }
+.ddOn { font-weight: 600; color: var(--purple, #7c3aed); }
+.ddMenu { position: absolute; left: 0; top: calc(100% + 6px); z-index: 30; min-width: 100%; max-height: 288px; overflow-y: auto; background: #fff; border: 1px solid #ece6fb; border-radius: 12px; padding: 4px; box-shadow: 0 18px 40px -12px color-mix(in srgb,var(--ac-deep,#4c1d95) 20%,transparent); animation: ddIn .22s cubic-bezier(.22, 1, .36, 1); }
+.ddMenu button { display: flex; width: 100%; padding: 8px 12px; border-radius: 8px; text-align: left; font-size: 13px; color: #344054; white-space: nowrap; }
+.ddMenu button:hover { background: var(--purple-soft, #f4efff); }
+.ddMenu button[aria-selected=true] { font-weight: 600; color: var(--purple, #7c3aed); }
+.ddMenu p { padding: 10px 12px; font-size: 12px; color: #98a2b3; }
+@keyframes ddIn { from { opacity: 0; transform: translateY(-4px); } }
+
+/* Pager buttons: Prev / Next labels next to numbered pages. */
+.pgGap { min-width: 18px; display: grid; place-items: center; color: #98a2b3; }
+.pgBtn:disabled { opacity: .4; cursor: not-allowed; }
+
+/* Inline file input inside a .file drop zone. */
+.fileInput { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+
+/* View toggle: active state comes from aria-pressed (no sliding ink in React). */
+.toggleOn { background: var(--purple-soft-2, #f1eafd); }
+
+@media (prefers-reduced-motion: reduce) { .ddMenu { animation: none; } }
+
+/* Pill tabs without the sliding ink: the active pill carries the ink look. */
+.tabOn { background: #fff; box-shadow: 0 2px 6px #33265b14; }
+
+/* Status dot in activity / deadline lists. */
+.dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.dotGreen { background: #22c55e; }
+.dotOrange { background: #fb923c; }
+.dotBlue { background: var(--ac-end,#6366f1); }
+
+/* Clickable table rows and the selected-row tint. */
+.rowClick { cursor: pointer; }
+.rowSel { background: color-mix(in srgb,var(--ac-soft,#f4efff) 50.2%,transparent); }
+/* Compact icon square inside table cells. */
+.sqSm { width: 32px !important; height: 32px !important; border-radius: 10px !important; }
+.sqSm svg { width: 15px; height: 15px; }

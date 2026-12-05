@@ -1,0 +1,8 @@
+.pipeline-bars{display:grid;gap:22px;margin:18px 0;padding:0;min-width:0}
+.pipeline-bar-row{display:grid;gap:9px;min-width:0}
+.pipeline-bar-row dt{font-size:13px;font-weight:600;color:#475467;overflow-wrap:anywhere}
+.pipeline-bar-row dd{margin:0;min-width:0}
+.pipeline-bar-values{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11px;color:#667085;margin-bottom:7px}
+.pipeline-bar-values strong{font-variant-numeric:tabular-nums;font-weight:600}
+.pipeline-bar-track{height:12px;border-radius:5px;background:#f2f0f8;overflow:hidden}
+.pipeline-bar-track span{display:block;height:100%;border-radius:5px;background:linear-gradient(90deg,#079ce8,#4a3aff)}

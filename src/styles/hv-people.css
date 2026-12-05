@@ -1,0 +1,33 @@
+/*
+ * One person-cell treatment everywhere (prototype .who: avatar + name in <b>
+ * at 600 ink, secondary line muted). Hand-written companion to the generated
+ * hv.css, loaded right after it; colours are theme variables only.
+ *
+ * Covers every way the port renders a name next to an avatar: <b>/<strong>,
+ * a link or name button, or bare text directly inside .who. The :has(.avatar)
+ * guard keeps icon-only .who rows (e.g. a location with a pin) unchanged.
+ */
+.hv .who:has(> .avatar),
+.hv .who b,
+.hv .who strong,
+.hv .who > a,
+.hv .who .namebtn {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Secondary line under a name: email, employee code, role. */
+.hv .who small {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* Employee / record IDs in tables (EMP-006, TEST-EMP-006 …): muted, a touch smaller than names. */
+.hv td.id-cell {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+}

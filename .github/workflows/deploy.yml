@@ -1,0 +1,85 @@
+# Check every push; deploy dev/qa/main to AWS ECS (Fargate).
+#
+# Deploys only branches listed in the repository variable AWS_DEPLOY_BRANCHES (comma-separated, e.g. main or dev,qa,main).
+# Each GitHub environment (dev, qa, production) then needs these variables (Settings -> Environments):
+#   AWS_REGION, AWS_ROLE_ARN, ECR_REPOSITORY (e.g. hirava-web), ECS_CLUSTER, ECS_SERVICE,
+#   ECS_TASK_FAMILY, CONTAINER_NAME (e.g. web), and optionally NEXT_PUBLIC_AUTH0_NAMESPACE.
+# Runtime settings and secrets (HIRAVA_API_URL, APP_BASE_URL, AUTH0_*, HIRAVA_PROXY_SECRET) live in the ECS task
+# definition and AWS Secrets Manager, never in this repository.
+# Add required reviewers to the "production" environment so main waits for approval.
+name: Check and deploy web
+
+on:
+  push:
+    branches: [dev, qa, main]
+  pull_request:
+    branches: [dev, qa, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Older code still has lint errors, so lint reports but does not block yet; type check and build do.
+      - name: Lint (report only)
+        run: npx eslint src
+        continue-on-error: true
+      # next build also type-checks (and generates the image type declarations a bare tsc run lacks).
+      - name: Type check and production build
+        run: npx next build --webpack
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && contains(format(',{0},', vars.AWS_DEPLOY_BRANCHES), format(',{0},', github.ref_name))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: ${{ github.ref_name == 'main' && 'production' || github.ref_name }}
+    permissions:
+      contents: read
+      id-token: write   # OIDC sign-in to AWS
+    steps:
+      - uses: actions/checkout@v4
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - name: Build and push image
+        id: image
+        env:
+          IMAGE: ${{ steps.ecr.outputs.registry }}/${{ vars.ECR_REPOSITORY }}:${{ github.sha }}
+        run: |
+          docker build --build-arg NEXT_PUBLIC_AUTH0_NAMESPACE="${{ vars.NEXT_PUBLIC_AUTH0_NAMESPACE }}" \
+            --build-arg NEXT_DEPLOYMENT_ID="${{ github.sha }}" -t "$IMAGE" .
+          docker push "$IMAGE"
+          echo "uri=$IMAGE" >> "$GITHUB_OUTPUT"
+      - name: Current task definition
+        run: aws ecs describe-task-definition --task-definition "${{ vars.ECS_TASK_FAMILY }}" --query taskDefinition > task-definition.json
+      - id: render
+        uses: aws-actions/amazon-ecs-render-task-definition@v1
+        with:
+          task-definition: task-definition.json
+          container-name: ${{ vars.CONTAINER_NAME }}
+          image: ${{ steps.image.outputs.uri }}
+      - name: Deploy (rolls back automatically if the new version is unhealthy)
+        uses: aws-actions/amazon-ecs-deploy-task-definition@v2
+        with:
+          task-definition: ${{ steps.render.outputs.task-definition }}
+          cluster: ${{ vars.ECS_CLUSTER }}
+          service: ${{ vars.ECS_SERVICE }}
+          wait-for-service-stability: true

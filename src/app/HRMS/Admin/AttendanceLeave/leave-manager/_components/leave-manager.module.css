@@ -1,0 +1,24 @@
+/* Leave calendar: the month grid in the prototype's language (hv.css has no calendar). */
+.flip { transform: rotate(180deg); }
+.month { min-width: 9rem; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink); }
+.legend { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 0 !important; }
+.legend b { font-weight: 600; color: #475467; margin-right: 4px; }
+.sw { width: 8px; height: 8px; border-radius: 50%; flex: none; display: inline-block; }
+.type { display: inline-flex; align-items: center; gap: 8px; }
+
+.calWrap { border: 1px solid #f0eef6; border-radius: 14px; }
+.cal { min-width: 520px; table-layout: fixed; }
+.cal th { text-align: center !important; }
+.cal td { padding: 4px !important; vertical-align: top !important; background: #fff; border-left: 1px solid #f5f3fa; }
+.cal td:first-child { border-left: 0; }
+.cal tbody tr:hover { background: transparent !important; }
+.cal td.out { background: #faf9fd; }
+.day { display: flex; flex-direction: column; min-height: 4.25rem; padding: 6px; border-radius: 10px; border: 1px solid transparent; transition: background .2s, border-color .2s; }
+.day:hover { background: #faf7ff; border-color: #ece4fb; }
+.today { border-color: var(--ac-light,#a78bfa); background: var(--ac-soft,#f4efff); }
+.dn { font-size: 12px; font-weight: 600; color: var(--ink); }
+.out .dn { color: var(--muted-2); }
+.today .dn { color: var(--purple); }
+.evs { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 4px; }
+.ev { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.moreEv { font-size: 10px; color: var(--muted); }

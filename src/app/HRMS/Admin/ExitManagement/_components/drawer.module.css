@@ -1,0 +1,19 @@
+/* Right-side drawer used by the Exit Management dialogs.
+   The transform lives only on the fixed panel itself, never on an ancestor. */
+.backdrop {
+  animation: fade .3s ease both;
+}
+.panel {
+  animation: slide .5s cubic-bezier(.22, 1, .36, 1) both;
+}
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slide {
+  from { transform: translateX(105%); }
+  to { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .backdrop, .panel { animation: none; }
+}

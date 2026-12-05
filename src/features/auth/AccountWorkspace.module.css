@@ -1,0 +1,12 @@
+/* Account access – extras next to the prototype classes (new screens/account-access.html). */
+.subtitle { max-width: 980px; }
+/* Invite row: name / email / role / employee record / button on one line, as in the prototype. */
+.inviteRow { grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)) !important; align-items: end; }
+.inviteRow > button { align-self: end; justify-content: center; }
+.advanced { font-size: 12px; color: #475467; }
+.advanced summary { cursor: pointer; font-weight: 600; color: #625973; }
+.advanced label { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+.inviteGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 10px; }
+.invite { border: 1px solid #f0edf7; border-radius: 12px; }
+.roleOption { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid #f0edf7; border-radius: 10px; font-size: 13px; }
+.srOnly { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

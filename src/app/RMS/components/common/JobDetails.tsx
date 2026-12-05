@@ -1,0 +1,254 @@
+"use client"
+import ResumePreview from "@/features/documents/ResumePreview";
+
+import Link from "next/link"
+import type React from "react"
+import { MdEdit } from "react-icons/md"
+
+interface JobDetailsProps {
+  jobDetails: {
+    label: string
+    value: string
+    name: string
+    type: string
+    isLink?: boolean
+    isReadOnly?: boolean
+    isRequired?: boolean // Added for mandator fields
+    fileName?: string
+    options?: Array<{ value: string; label: string }>
+  }
+  isEdit: boolean
+  disabledData?: any
+  handelOnStatus?: (name: string, value: boolean) => void
+  onFieldChange?: (fieldName: string, value: any) => void
+  onFileChange?: (fieldName: string, file: File) => void // File upload handler
+  uploadingFiles?: { [key: string]: boolean } // Upload state
+  errors?: { [key: string]: string } // Error state
+}
+
+function JobDetails({ jobDetails, isEdit, disabledData, handelOnStatus, onFieldChange, onFileChange, uploadingFiles = {}, errors = {}, }: JobDetailsProps) {
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
+    if (onFieldChange) {
+      let value: any = e.target.value
+
+      // Handle number inputs
+      if (jobDetails.type === "number") {
+        value = Number(value) || 0
+      }
+
+      onFieldChange(jobDetails.name, value)
+    }
+  }
+
+  const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0]
+    if (file && onFileChange) {
+      // Call the file upload handler
+      onFileChange(jobDetails.name, file)
+    }
+  }
+
+  // Function to get clean input value (remove "-" and "0" for better UX)
+  const getInputValue = () => {
+    if (jobDetails?.value === "-") return ""
+    if (jobDetails?.type === "number" && (jobDetails?.value === "0" || jobDetails?.value === "-")) return ""
+    return jobDetails?.value
+  }
+
+  // Get file name from URL or stored fileName
+  const getFileName = (url: string) => {
+    if (jobDetails.fileName) {
+      return jobDetails.fileName
+    }
+    try {
+      const urlParts = url.split("/")
+      const fileName = urlParts[urlParts.length - 1]
+      return decodeURIComponent(fileName.split("_").slice(1).join("_")) // Remove timestamp prefix
+    } catch {
+      return "View File"
+    }
+  }
+
+  // Get file extension
+  const getFileExtension = (url: string) => {
+    try {
+      return url.split(".").pop()?.toLowerCase() || ""
+    } catch {
+      return ""
+    }
+  }
+
+  const renderInputField = () => {
+    const baseClasses =
+      "px-2 py-1 text-sm w-full outline-none bg-gray-200 rounded-lg focus:bg-white focus:ring-2 focus:ring-indigo-500"
+
+    switch (jobDetails.type) {
+      case "text":
+      case "number":
+      case "email":
+        return (
+          <input data-ui="field"
+            name={jobDetails.name}
+            disabled={disabledData?.[jobDetails.name]}
+            type={jobDetails.type}
+            className={baseClasses}
+            value={getInputValue()}
+            onChange={handleInputChange}
+            placeholder={jobDetails.type === "number" ? "Enter amount" : `Enter ${jobDetails.label.toLowerCase()}`}
+            required={jobDetails.isRequired}
+          />
+        )
+
+      case "date":
+      case "time":
+        return (
+          <input data-ui="field"
+            name={jobDetails.name}
+            disabled={disabledData?.[jobDetails.name]}
+            type={jobDetails.type}
+            className={baseClasses}
+            value={getInputValue()}
+            onChange={handleInputChange}
+            required={jobDetails.isRequired}
+          />
+        )
+
+      case "url":
+        return (
+          <input data-ui="field"
+            name={jobDetails.name}
+            disabled={disabledData?.[jobDetails.name]}
+            type="url"
+            className={baseClasses}
+            value={getInputValue()}
+            onChange={handleInputChange}
+            placeholder="https://example.com"
+            required={jobDetails.isRequired}
+          />
+        )
+
+      case "file":
+        const isUploading = uploadingFiles[jobDetails.name]
+
+        return (
+          <div>
+            {/* Simple File Input */}
+            <input data-ui="field"
+              name={jobDetails.name}
+              disabled={disabledData?.[jobDetails.name] || isUploading}
+              type="file"
+              className={baseClasses}
+              onChange={handleFileChange}
+              accept=".pdf,.doc,.docx"
+              required={jobDetails.isRequired && !jobDetails.value}
+            />
+
+            {/* Show uploading status */}
+            {uploadingFiles[jobDetails.name] && (
+              <div className="mt-1 text-sm text-blue-600">
+                📤 Uploading {jobDetails.label}...
+              </div>
+            )}
+
+
+            {/* Show error if any */}
+            {errors[jobDetails.name] && <p className="mt-1 text-xs text-red-500">{errors[jobDetails.name]}</p>}
+          </div>
+        )
+
+
+      case "select":
+        return (
+          <select data-ui="field"
+            name={jobDetails.name}
+            disabled={disabledData?.[jobDetails.name]}
+            value={jobDetails.value === "-" ? "" : jobDetails.value}
+            onChange={handleInputChange}
+            className={baseClasses}
+            required={jobDetails.isRequired}
+          >
+            <option value="">Select {jobDetails.label}</option>
+            {jobDetails.options?.map((option: any) => (
+              <option key={option.value} value={option.label}>
+                {option.label}
+              </option>
+            ))}
+          </select>
+        )
+
+      default:
+        return <p className="font-medium">{jobDetails.value}</p>
+    }
+  }
+
+  const renderDisplayValue = () => {
+    if (jobDetails.isLink && jobDetails.value !== "-" && jobDetails.value) {
+      return (
+        <Link
+          href={jobDetails.value.startsWith("http") ? jobDetails.value : `https://${jobDetails.value}`}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-medium text-blue-600 break-all hover:underline"
+        >
+          {jobDetails.value}
+        </Link>
+      )
+    }
+
+    // Shared private resume preview; retained file URLs keep their existing behavior.
+    if (jobDetails.type === "file" && jobDetails.value) {
+      return <ResumePreview url={jobDetails.value} label={getFileName(jobDetails.value) || "Resume"} />;
+    }
+
+    // Format date display
+    if (jobDetails.type === "date" && jobDetails.value !== "-" && jobDetails.value) {
+      try {
+        const date = new Date(jobDetails.value)
+        return (
+          <p className="font-medium">
+            {date.toLocaleDateString("en-IN", {
+              year: "numeric",
+              month: "short",
+              day: "numeric",
+            })}
+          </p>
+        )
+      } catch (error) {
+        return <p className="font-medium">{jobDetails.value}</p>
+      }
+    }
+
+    return <p className="font-medium">{jobDetails.value || "-"}</p>
+  }
+
+  // Check if field should be editable
+  const isFieldEditable = isEdit && !jobDetails.isReadOnly && !disabledData?.[jobDetails.name]
+  const showEditIcon = isEdit && !jobDetails.isReadOnly && disabledData?.[jobDetails.name] && handelOnStatus
+
+  return (
+    <div className="text-[#545151]">
+      <div className="flex items-center justify-between w-full">
+        <div className="w-full">
+          <p className="mb-1 text-sm text-gray-500">
+            {jobDetails.label}
+            {jobDetails.isRequired && <span className="ml-1 text-red-500">*</span>}
+          </p>
+          {isFieldEditable ? renderInputField() : renderDisplayValue()}
+        </div>
+
+        {showEditIcon && (
+          <div
+            onClick={() => handelOnStatus(jobDetails.name, false)}
+            className="p-1 ml-2 rounded cursor-pointer hover:bg-gray-100"
+            title={`Edit ${jobDetails.label}`}
+          >
+            <MdEdit size={16} color="#6B7280" />
+          </div>
+        )}
+      </div>
+    </div>
+  )
+}
+
+export default JobDetails

@@ -1,0 +1,77 @@
+/* Extra rules for the Exit Management port that the generated hv.css lacks (prototype: new screens/exit.html). */
+
+/* Quick actions that are buttons (Initiate / Generate Report) look like the prototype's .qa links. */
+.qaRow > button {
+  display: flex; align-items: center; gap: 12px; padding: 14px; text-align: left;
+  background: #ffffffd6; border: 1px solid #ffffffb3; border-radius: 16px; font-weight: 600; font-size: 12.5px;
+  box-shadow: var(--sh); transition: transform .35s var(--ease), border-color .3s;
+}
+.qaRow > button:hover:not(:disabled) { transform: translateY(-3px); border-color: var(--ac-line,#d9ccfb); }
+.qaRow > button:disabled { opacity: .5; cursor: not-allowed; }
+.qaRow > button > :global(.arr) { margin-left: auto; color: #c3b5ec; }
+@media (max-width: 1000px) { .qaRow { grid-template-columns: repeat(2, 1fr) !important; } }
+
+/* Pill switch (prototype .tabs). The active pill is drawn without the prototype's JS ink. */
+.pills { background: #fff !important; border: 1px solid #e9e5f2; }
+.pills > button:global(.on) { background: var(--purple-soft-2); }
+.tabs > button:global(.on) { background: #fff; box-shadow: 0 2px 6px #33265b14; }
+
+/* Disabled prototype buttons */
+
+/* Card whose body centres in the remaining height (pair of cards on one row). */
+.stretch { display: flex; flex-direction: column; }
+.fill { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+
+/* Wide drawer (Initiate Exit / Exit Details) like the prototype's 820px drawer. */
+.wide { width: min(820px, calc(100vw - 24px)) !important; }
+.xwide { width: min(1040px, calc(100vw - 24px)) !important; }
+
+/* Drawer body split: form + a narrow side card that keeps its content height. */
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 18px; align-items: start; }
+@media (max-width: 760px) { .split { grid-template-columns: 1fr; } }
+
+/* Small text helpers */
+.muted { color: var(--muted); font-size: 12px; }
+.err { color: var(--red); font-size: 11px; }
+
+/* Horizontal approval steps: no vertical connector. */
+.wfRow > :global(.st)::before { display: none; }
+
+/* Two cards per row; a lone last card spans the row. */
+.pairGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: stretch; }
+.pairGrid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (max-width: 760px) { .pairGrid { grid-template-columns: 1fr; } }
+
+/* Form field spanning two columns of .form.three (single column on phones). */
+.span2 { grid-column: span 2; }
+@media (max-width: 760px) { .span2 { grid-column: auto; } }
+
+/* Back link: chevron pointing left */
+.flip { transform: rotate(180deg); }
+
+/* Create template: DO's / Don'ts strip */
+.tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; padding: 16px 20px; border-top: 1px solid var(--line); background: #fcfbff; }
+.tips ol { margin: 6px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; line-height: 1.55; }
+.tipHead { display: block; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; }
+
+/* Create template: stage timeline (prototype probation-style steps) */
+.timeline { display: flex; align-items: flex-start; overflow-x: auto; padding-bottom: 4px; }
+.step, .stepOn { flex: none; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; border-radius: 10px; }
+.step b, .stepOn b { margin-top: 8px; max-width: 9rem; font-size: 12.5px; }
+.stepOn b { color: var(--purple); }
+.step small, .stepOn small { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.stepDot { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; border: 2px solid #ece8f6; background: var(--purple-soft); color: var(--purple); transition: border-color .2s, background .2s; }
+.step:hover .stepDot { border-color: var(--ac-lighter,#c4b5fd); }
+.stepOn .stepDot { border-color: var(--purple); background: var(--purple); color: #fff; box-shadow: 0 6px 14px -6px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent); }
+.stepLine { flex: 1; min-width: 40px; height: 3px; margin: 19px 8px 0; border-radius: 3px; background: #ece8f6; }
+
+/* Create template: stage list as a full-width strip */
+.stageGrid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.stage, .stageOn { display: flex; align-items: center; gap: 4px; border: 1px solid #f0edf7; border-radius: 12px; background: #fff; padding-right: 4px; transition: background .2s, border-color .2s; }
+.stage:hover { background: #faf8ff; }
+.stageOn { border-color: var(--purple-line); box-shadow: inset 3px 0 0 var(--purple); background: #f7f3ff; }
+.stageBtn { flex: 1; min-width: 0; text-align: left; padding: 10px 14px; display: flex; flex-direction: column; gap: 4px; }
+.stageBtn b { font-size: 13px; }
+.stageBtn small { font-size: 11.5px; color: var(--muted); }
+
+/* Pager Prev/Next when unavailable */

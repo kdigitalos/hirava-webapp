@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      // HRMS and RMS were merged from two standalone apps that each used "@/*"
+      // for their own src root. Exact patterns win over wildcards, and the
+      // final wildcard is tried left-to-right, so HRMS resolves first and RMS
+      // picks up whatever HRMS does not define.
+
+      // HRMS pages live under src/app/HRMS, but the API routes it imports DTO
+      // types from are at src/app/api — so try the HRMS segment, then src/app.
+      "@/app/*": ["./src/app/HRMS/*", "./src/app/*"],
+      "@/components/*": ["./src/app/RMS/components/*"],
+      "@/*": ["./src/modules/hrms/*", "./src/modules/rms/*", "./src/*"]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".next"
+  ]
+}

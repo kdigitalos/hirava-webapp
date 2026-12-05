@@ -1,0 +1,9 @@
+.editor { border:1px solid #d9dce7; border-radius:8px; background:#fff; overflow:hidden; }
+.tools { display:flex; align-items:center; justify-content:flex-end; gap:12px; min-height:40px; padding:4px 8px; border-top:1px solid #eeeaf6; background:#faf9fe; }
+.sparkle { width:30px; height:30px; display:grid; place-items:center; flex-shrink:0; border:1px solid #ded5f9; border-radius:8px; background:#f0eaff; color:#7145d6; cursor:pointer; transition:background .15s,box-shadow .15s; }
+.sparkle:hover { background:#e5d9ff; box-shadow:0 2px 8px #6339d91a; }
+.sparkle:focus-visible { outline:3px solid #a995ef; outline-offset:2px; }
+.sparkle:disabled { opacity:.5; cursor:not-allowed; }
+.preview { padding:18px; border-top:1px solid #e5defb; background:#fcfbff; }
+.notice { font-size:12px; color:#267051; }
+@media(prefers-reduced-motion:reduce) { .sparkle { transition:none; } }

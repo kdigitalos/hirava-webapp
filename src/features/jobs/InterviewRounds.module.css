@@ -1,0 +1,24 @@
+/* Interview rounds editor, following the approved prototype (new screens/job-new.html: .stepper, .rrow, .lv). */
+.count{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--muted,#788195)}
+.count small{font-size:11.5px;font-weight:500}
+.stepper{display:flex;align-items:center;border:1px solid var(--line-2,#e2e3ed);border-radius:10px;background:#fff;overflow:hidden}
+.stepper button{width:32px;height:32px;display:grid;place-items:center;font-size:16px;font-weight:700;color:var(--purple,#7c3aed);transition:background .2s}
+.stepper button:hover:not(:disabled){background:var(--purple-soft,#f4efff)}
+.stepper button:disabled{color:#c9c3d9;background:none;cursor:not-allowed}
+.stepper output{min-width:28px;text-align:center;font-size:13px;font-weight:700;color:var(--ink,#172033)}
+.rows{display:flex;flex-direction:column;gap:8px;margin:12px 0 0;padding:0;list-style:none}
+.row{display:grid;grid-template-columns:44px minmax(0,1.3fr) minmax(0,1fr) auto;gap:10px;align-items:end;padding:10px;border:1px solid #f0edf7;border-radius:14px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.row:hover{border-color:var(--ac-line,#ddd2fa);box-shadow:0 8px 18px #1b18320a}
+.row:focus-within{border-color:var(--ac-lighter,#c4b5fd);box-shadow:0 0 0 3px var(--ac-soft-2,#ede9fe)}
+.level{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff;background:linear-gradient(135deg,var(--ac-end,#5164f3),var(--ac,#873cf2))}
+.level.ai{background:linear-gradient(135deg,#0ea5e9,var(--ac,#7c3aed))}
+.controls{display:flex;gap:2px;align-self:center}
+.controls button:disabled{opacity:.4;cursor:not-allowed}
+.remove:hover:not(:disabled){color:var(--red,#dc2626)}
+.hint{font-size:11.5px;color:var(--muted,#788195);margin:10px 0 0}
+.classic{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:#475467;background:#faf8ff;border:1px dashed #d0c3f5;border-radius:12px;padding:12px 14px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.flow{list-style:none;margin:0}
+.flip{transform:rotate(180deg)}
+@media(max-width:700px){.row{grid-template-columns:40px minmax(0,1fr)}.row>:global(.f),.controls{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.row,.stepper button{transition:none}}

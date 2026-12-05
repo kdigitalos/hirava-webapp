@@ -1,0 +1,5 @@
+/* Distribution tab extras; cards use the prototype's .dest (new screens/job-detail.html). */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px}
+.grid > :global(.dest) + :global(.dest){margin-top:0}
+.preview{white-space:pre-wrap;max-height:220px;overflow:auto;overflow-wrap:anywhere}
+.preview p{margin-top:6px}

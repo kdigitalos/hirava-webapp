@@ -1,0 +1,13 @@
+/* Basic Information: logo uploader column + three-column form (new screens/organization.html). */
+.basic { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 20px; align-items: start; }
+.logoCol { display: flex; flex-direction: column; gap: 8px; }
+.logoCol :global(.btn) { width: 100%; justify-content: center; }
+.hidden { display: none; }
+
+@media (max-width: 1100px) {
+  .basic :global(.form.three) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .basic { grid-template-columns: 1fr; }
+  .basic :global(.form.three) { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,55 @@
+/* Extras for the self-service Leave & Attendance screens that the generated hv.css does not have.
+   Used next to the prototype classes (card, kpi, tw, form, f, chip, track ...). */
+
+/* Leave-type colour dots (table, read-only field, calendar markers, legend). */
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.annual { background: #4f46e5; }
+.sick { background: #dc2626; }
+.personal { background: var(--ac,#7c3aed); }
+.public { background: #059669; }
+.type { display: inline-flex; align-items: center; gap: 8px; }
+
+/* Balance bars: one gradient per leave kind (default purple comes from .track i). */
+.barSick { background: linear-gradient(90deg, #fca5a5, #dc2626) !important; }
+.barPublic { background: linear-gradient(90deg, #6ee7b7, #059669) !important; }
+.barAnnual { background: linear-gradient(90deg, #a5b4fc, #4f46e5) !important; }
+.balanceTrack { margin-top: 12px; height: 8px !important; }
+.unit { font-size: 13px; font-weight: 600; color: var(--muted); margin-left: 4px; letter-spacing: 0; }
+
+/* Disabled row actions (edit / withdraw on non-pending requests). */
+.acts { display: flex; gap: 4px; }
+.acts button:disabled { opacity: .35; cursor: not-allowed; transform: none; background: none; color: #667085; }
+.danger:not(:disabled):hover { background: var(--red-bg) !important; color: var(--red) !important; }
+
+/* Full / half day radios. */
+.radios { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; min-height: 40px; }
+.radios label { display: inline-flex; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 500; color: var(--ink-2); cursor: pointer; }
+.radios input { width: 15px; height: 15px; accent-color: var(--purple); }
+.radios input:disabled + span { color: var(--muted-2); }
+
+/* Read-only field that shows a coloured dot or a status chip. */
+.roField { display: flex !important; align-items: center; gap: 8px; background: #fbfaff; }
+.ro { background: #fbfaff; cursor: default; }
+
+/* Form card fills its row height; the submit button sits at the bottom. */
+.fill { display: flex; flex-direction: column; }
+.fill > form { flex: 1; align-content: start; }
+.submitRow { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
+
+/* Month calendar: card stretches to the form height and the day grid takes the spare room. */
+.cal { display: flex; flex-direction: column; }
+.week, .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.week div { background: var(--head); color: var(--head-ink); font-size: 11px; font-weight: 600; text-align: center; padding: 8px 2px; border-radius: 8px; letter-spacing: .04em; text-transform: uppercase; }
+.days { flex: 1; grid-auto-rows: minmax(44px, 1fr); margin-top: 4px; }
+.day { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 5px; padding-top: 7px; border: 1px solid #f0edf7; border-radius: 10px; font-size: 12.5px; font-variant-numeric: tabular-nums; transition: border-color .25s, background .25s; }
+.day:hover { border-color: var(--ac-line,#ddd2fa); background: #fcfaff; }
+.blank { border-color: transparent; background: none; }
+.blank:hover { border-color: transparent; background: none; }
+.marks { display: flex; flex-wrap: wrap; gap: 2px; justify-content: center; min-height: 3px; padding: 0 2px; }
+.marks span { width: 14px; height: 3px; border-radius: 3px; }
+.legendRow { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12px; color: #525a70; }
+.legendRow b { font-weight: 600; color: var(--ink-2); margin-right: 4px; }
+.prev svg { transform: rotate(180deg); }
+
+/* Edit pages (standalone routes). */
+.narrowNote { max-width: 640px; }

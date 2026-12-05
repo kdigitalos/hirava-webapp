@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "../features/workspace/interface.css";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* One typeface app-wide: Plus Jakarta Sans, as in the approved prototype (new screens/assets/hv.css). */
+  --font-sans: var(--font-jakarta), HiravaInter, Arial, sans-serif;
+  /* Code blocks only. */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/*
+ * The prototype keeps the browser's bold headings; Tailwind preflight resets
+ * them to font-weight:inherit, so bare prototype headings (e.g. the systems
+ * page "HRMS"/"RMS" cards) rendered at 400. Base layer: utilities and the
+ * .hv page rules still override it.
+ */
+@layer base {
+  .hv h1, .hv h2, .hv h3, .hv h4 { font-weight: 700; }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), HiravaInter, Arial, sans-serif;
+}
+
+/* ---------------------------------------------------------------------------
+   HRMS shell utilities.
+
+   The shell markup (Sidebar, Header, module subnav layouts) references these
+   classes; they lived in the HRMS app's own globals.css, which was dropped
+   when the two apps were merged.
+   --------------------------------------------------------------------------- */
+
+:root {
+  /* Sidebar chrome colour. Sidebar.tsx reads this via var(--sidebar-chrome). */
+  --sidebar-chrome: #1e2632;
+
+  /*
+   * Accent gradient for active and hovered sidebar rows. Both sidebars build
+   * their gradient from these two stops, so a theme only has to redefine the
+   * pair. Defaults match the "midnight" theme in config/themes.ts.
+   */
+  --sidebar-active-from: #464e77;
+  --sidebar-active-to: var(--ac-end,#6366f1);
+}
+
+/* Theme variants — ids and accents mirror THEME_OPTIONS in config/themes.ts. */
+[data-theme="midnight"] {
+  --sidebar-chrome: #1a2332;
+  --sidebar-active-from: #464e77;
+  --sidebar-active-to: var(--ac-end,#6366f1);
+}
+
+[data-theme="ocean"] {
+  --sidebar-chrome: #0f2741;
+  --sidebar-active-from: #17456b;
+  --sidebar-active-to: #0ea5e9;
+}
+
+[data-theme="emerald"] {
+  --sidebar-chrome: #0f2a22;
+  --sidebar-active-from: #155141;
+  --sidebar-active-to: #10b981;
+}
+
+[data-theme="violet"] {
+  --sidebar-chrome: #231832;
+  --sidebar-active-from: #3f2b63;
+  --sidebar-active-to: var(--ac-light,#8b5cf6);
+}
+
+[data-theme="sunset"] {
+  --sidebar-chrome: #2b1f1f;
+  --sidebar-active-from: #5c2b3a;
+  --sidebar-active-to: #f43f5e;
+}
+
+[data-theme="graphite"] {
+  --sidebar-chrome: #1f242b;
+  --sidebar-active-from: #3a4352;
+  --sidebar-active-to: #64748b;
+}
+
+/* Page canvas behind HRMS content. */
+.app-canvas {
+  background-color: #f1f5f9;
+}
+
+/* Scrollable region that keeps its scrollbar out of the layout. */
+.scrollbar-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Aurora backdrop (approved redesign). Slowly drifting, blurred clouds in the
+   logo colours over #f4f3fb, plus a faint violet dot grid masked to the centre.
+   Both layers are fixed pseudo-elements on body, so no page wrapper gets a
+   transform or filter (inline position:fixed modals keep working).
+   --------------------------------------------------------------------------- */
+body{background:#f4f3fb}
+body::before{content:"";position:fixed;inset:-20%;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(38% 42% at 12% 18%,var(--aur-1,#b4c2ff) 0,transparent 70%),
+    radial-gradient(34% 40% at 88% 12%,var(--aur-2,#dcc2ff) 0,transparent 70%),
+    radial-gradient(40% 45% at 78% 82%,var(--aur-3,#cfc2ff) 0,transparent 70%),
+    radial-gradient(36% 40% at 22% 88%,var(--aur-4,#c9dcff) 0,transparent 70%),
+    radial-gradient(30% 30% at 50% 50%,var(--ac-soft,#f5f3ff) 0,transparent 70%);
+  filter:blur(10px) saturate(1.15);animation:hv-aurora 26s ease-in-out infinite alternate;will-change:transform}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:radial-gradient(color-mix(in srgb,var(--ac,#7c3aed) 12.2%,transparent) 1px,transparent 1.2px);background-size:22px 22px;
+  -webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 20%,transparent 80%);
+  mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 20%,transparent 80%)}
+@keyframes hv-aurora{0%{transform:translate(0,0) rotate(0) scale(1)}50%{transform:translate(-3%,2%) rotate(4deg) scale(1.05)}100%{transform:translate(3%,-2%) rotate(-3deg) scale(1.02)}}
+/* Entrance used by workspace content blocks; fill-mode backwards leaves no transform behind. */
+@keyframes hv-rise{from{opacity:0;transform:translateY(12px)}}
+@keyframes hv-fade{from{opacity:0}}
+.system-choice{background:transparent}
+@media(prefers-reduced-motion:reduce){body::before{animation:none}
+  /* Prototype hv.css: near-instant motion; infinite loops (pulse, dot, float, shimmer) run once. */
+  .hv *,.hv *::before,.hv *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

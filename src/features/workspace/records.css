@@ -1,0 +1,71 @@
+.record-workspace { --record-line:#eeedf4; margin:4px auto; max-width:1480px; }
+.record-back { display:inline-flex; align-items:center; gap:8px; color:#898397; font-size:12px; margin:0 0 22px; }
+.record-back:hover { color:var(--ac,#7c3aed); }
+.record-hero { display:flex; align-items:center; flex-wrap:wrap; gap:20px; margin-bottom:28px; }
+.record-avatar { display:grid; place-items:center; width:72px; height:72px; border-radius:23px; background:linear-gradient(140deg,#e4daff,#f6f0ff); border:1px solid #ffffff; color:#8258d4; font-size:25px; font-weight:650; flex-shrink:0; }
+.record-identity { min-width:0; flex:1; }
+.record-eyebrow { color:#898197; font-size:11px; margin-bottom:5px; letter-spacing:.04em; }
+.workspace-canvas .record-identity h1 { font-size:29px!important; letter-spacing:-1px; margin:0; overflow-wrap:anywhere; }
+.record-badges { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
+.record-badges>span { background:#fff9; color:#70627f; border:1px solid #e4dfee; border-radius:6px; padding:3px 8px; font-size:10px; }
+.record-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.record-primary,.record-secondary { display:inline-flex; justify-content:center; align-items:center; gap:7px; font-size:12px; padding:11px 16px; border-radius:10px; font-weight:600; }
+.record-primary { background:#8050de; color:white; box-shadow:0 3px 8px #7143c322; }
+.record-secondary { background:#ffffffb5; color:#776487; border:1px solid #e5dff0; }
+.record-actions button:disabled { opacity:.5; }
+.record-summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-bottom:26px; }
+.record-metric { background:#ffffffb5; padding:17px 19px; border:1px solid #ffffff; border-radius:13px; min-width:0; }
+.record-metric>span { display:block; color:#766881; font-size:10px; margin-bottom:6px; }
+.record-metric>strong { display:block; font-size:12px; color:#514a61; font-weight:550; overflow-wrap:anywhere; }
+.record-columns { display:block; }
+/* Side cards render as a full-width strip above the tabs; each card keeps its own height. */
+.record-aside { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); align-items:start; gap:18px; margin-bottom:24px; }
+.record-aside>.record-card { margin-bottom:0; }
+.record-main { min-width:0; }
+.record-tabs { display:flex; gap:26px; border-bottom:1px solid #dcd7e8; margin-bottom:22px; overflow-x:auto; }
+.record-tabs button { white-space:nowrap; padding:0 0 13px; font-size:12px; font-weight:500; color:#93869e; border-bottom:2px solid transparent; transition:color .25s, border-color .25s; }
+.record-tabs button:hover { color:var(--ac,#7c3aed); }
+.record-tabs button[aria-selected=true] { color:#8251d7; border-bottom-color:#8251d7; }
+.record-panel[hidden] { display:none!important; }
+.record-panel { min-width:0; outline-offset:5px; }
+.record-panel:not([hidden]) { animation:hv-rise .4s cubic-bezier(.22,1,.36,1) backwards; }
+.record-card { border:1px solid var(--record-line); border-radius:17px; background:white; padding:24px; margin-bottom:18px; }
+.workspace-canvas .record-card h2 { font-size:14px; font-weight:650; letter-spacing:0; color:#41384f; }
+.record-card>header { margin-bottom:22px; }
+.record-card>header>p { font-size:11px; color:#766881; margin-top:5px; line-height:1.6; }
+.record-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px 28px; font-size:13px; overflow-wrap:anywhere; }
+.record-fields label,.record-fields>div>p:first-child { font-size:11px!important; color:#766881!important; }
+.record-fields select { width:100%; padding:9px; border:1px solid #e7e1ed; background:#faf8fd; margin-top:5px; }
+.record-fields p,.record-fields a { font-size:12px; }
+.record-audit { display:grid; gap:18px; }
+.record-audit>div { border-bottom:1px solid #f1edf5; padding-bottom:18px; overflow-wrap:anywhere; font-size:12px; line-height:1.7; }
+.record-audit>div:last-child { border:0; padding:0; }
+.record-link { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:13px 0; font-size:12px; color:#8154cb; }
+.record-aside .record-card { padding:21px; }
+.record-empty { color:#766881; font-size:12px; line-height:1.8; padding:12px 0; }
+.record-panel>section[class*="surface"],.record-panel>div>section { margin-top:0; }
+.hiring-timeline { list-style:none; padding:0; margin:0; }
+.hiring-timeline li { display:flex; gap:12px; position:relative; padding-bottom:24px; }
+.hiring-timeline li:not(:last-child):before { content:""; position:absolute; top:30px; bottom:4px; left:13px; border-left:1px solid #e7dff2; }
+.hiring-timeline li:last-child { padding-bottom:0; }
+.hiring-step-icon { height:28px; width:28px; flex-shrink:0; border:1px solid #e5ddee; border-radius:9px; color:#a394b3; background:#fbf9fd; display:grid; place-items:center; font-size:10px; }
+.hiring-timeline li[data-current=true] .hiring-step-icon { color:#8050de; background:#efe7ff; border-color:#d6c1f9; }
+.hiring-timeline h3 { font-size:12px!important; font-weight:600; color:#665674; margin:3px 0 4px; }
+.hiring-timeline p { font-size:10px; color:#82708f; margin-bottom:10px; }
+.hiring-timeline button { padding:7px 12px; font-size:11px; }
+@media(max-width:1100px){.record-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.record-aside{gap:14px}.record-hero{gap:14px}.record-actions{width:100%}}
+@media(max-width:540px){.record-fields,.record-aside{grid-template-columns:1fr}.record-card{padding:20px}.record-summary{gap:8px}.record-metric{padding:13px}.record-tabs{gap:20px}.record-avatar{width:54px;height:54px;border-radius:16px;font-size:20px}.workspace-canvas .record-identity h1{font-size:23px!important}}
+
+.employee-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.employee-profile-card{background:white;border:1px solid #eae6f0;border-radius:18px;padding:23px;min-width:0}
+.employee-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.employee-status{font-size:10px;color:#817090;border:1px solid #ebe4f3;background:#faf8fc;padding:4px 8px;border-radius:6px}
+.workspace-canvas .employee-profile-card h2{font-size:15px;font-weight:650;color:#4d3e5c;overflow-wrap:anywhere}
+.employee-profile-card>p{font-size:11px;color:#766881;margin-top:4px}
+.employee-profile-card dl{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+.employee-profile-card dt{font-size:10px;color:#766881;margin-bottom:4px}
+.employee-profile-card dd{font-size:12px;color:#756680;overflow-wrap:anywhere}
+.employee-profile-card footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #f0ebf5;padding-top:15px;gap:8px}
+@media(max-width:1150px){.employee-card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.employee-card-grid{grid-template-columns:1fr}}

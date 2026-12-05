@@ -1,0 +1,32 @@
+/* Additions for the Résumé repository (prototype language; layout from the applicants workspace). */
+.drawer { animation: slideIn .5s cubic-bezier(.22,1,.36,1) backwards; outline: 0; }
+.scrim { animation: fadeIn .3s ease backwards; }
+@keyframes slideIn { from { transform: translateX(112%); } }
+@keyframes fadeIn { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .drawer, .scrim { animation: none; } }
+
+.busy { opacity: .6; transition: opacity .2s; }
+.row { cursor: pointer; }
+.skills { display: flex; flex-wrap: wrap; gap: 4px; max-width: 320px; }
+.more { font-size: 11px; color: var(--muted); align-self: center; }
+.snippet { font-size: 11.5px; color: var(--muted); max-width: 420px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: block; }
+.mark { background: var(--ac-soft-2, #ede9fe); color: inherit; border-radius: 3px; padding: 0 1px; }
+
+.drop { display: grid; place-items: center; gap: 6px; text-align: center; padding: 30px 18px; border: 1.5px dashed var(--ac-line, #ddd6fe);
+  border-radius: 14px; background: var(--ac-soft, #f5f3ff); color: #4b4b63; font-size: 12.5px; cursor: pointer; transition: border-color .2s, background .2s; }
+.drop:hover, .dropOn { border-color: var(--ac, #7c3aed); background: var(--ac-soft-2, #ede9fe); }
+.drop svg { width: 26px; height: 26px; color: var(--ac, #7c3aed); }
+.drop b { font-size: 13.5px; color: #14112b; }
+.files { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; max-height: 280px; overflow: auto; }
+.file { display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 9px 12px; border: 1px solid #f0edf7; border-radius: 11px; font-size: 12.5px; }
+.file svg { width: 16px; height: 16px; color: var(--muted); }
+.fname { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #14112b; font-weight: 600; }
+.fname small { display: block; font-weight: 400; color: var(--muted); white-space: normal; }
+
+.preview { width: 100%; height: min(70vh, 760px); border: 1px solid #f0edf7; border-radius: 12px; background: #f7f6fb; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 16px; }
+.facts div small { display: block; font-size: 11px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; color: var(--muted); }
+.facts div span { font-size: 13px; color: #14112b; overflow-wrap: anywhere; }
+.links { display: grid; gap: 6px; }
+.text { font-size: 12px; line-height: 1.6; color: #4b4b63; white-space: pre-wrap; max-height: 260px; overflow: auto; padding: 12px 14px; border-radius: 12px; background: #faf9fd; border: 1px solid #f0edf7; }
+.kv { font-size: 30px; font-weight: 700; letter-spacing: -.04em; margin-top: 12px; line-height: 1; color: #14112b; }

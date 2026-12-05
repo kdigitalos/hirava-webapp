@@ -1,0 +1,24 @@
+/* Additions to the prototype styles (src/styles/hv.css, .hv[data-page="candidate-profile"]) for the React candidate profile. */
+
+/* Dynamic candidate fields (rendered by the shared JobDetails component) in an auto-fit grid like the prototype's form three. */
+.fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px 20px;font-size:13px;overflow-wrap:anywhere}
+.fields input:not([type=checkbox]):not([type=radio]),.fields select,.fields textarea{width:100%;min-height:40px;border:1px solid var(--line-2);border-radius:10px;background:#fff;padding:8px 12px;font-size:13px;outline:0;transition:border-color .2s,box-shadow .2s}
+.fields input:disabled,.fields select:disabled,.fields textarea:disabled{background:#faf9fd;color:#344054}
+.fields input:focus,.fields select:focus,.fields textarea:focus{border-color:var(--ac-light,#a78bfa);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac,#7c3aed) 7.8%,transparent)}
+.fields p{font-size:12.5px}
+
+/* Consent records: one record per row. */
+.audit{display:flex;flex-direction:column}
+.audit>div{padding:12px 0;font-size:12.5px;line-height:1.7;overflow-wrap:anywhere}
+.audit>div+div{border-top:1px solid #f2f0f7}
+.audit>div:first-child{padding-top:0}
+
+/* The shared HiringFlowList renders record-primary / record-secondary buttons; draw them as prototype .btn.sm. */
+.flow :global(.record-primary),.flow :global(.record-secondary){display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;border-radius:8px;padding:7px 11px;border:1px solid var(--line-2);background:#fff;color:var(--ink-2);transition:transform .2s,box-shadow .2s,color .2s}
+.flow :global(.record-primary){background:var(--purple);border-color:var(--purple);color:#fff;box-shadow:0 8px 20px -8px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent)}
+.flow :global(.record-primary:hover){background:var(--purple-2)}
+.flow :global(.record-secondary:hover){color:var(--purple);border-color:#d4cbe9}
+.flow :global(.record-primary:disabled),.flow :global(.record-secondary:disabled){opacity:.5;cursor:not-allowed;box-shadow:none}
+
+/* Answers keep line breaks the candidate typed. */
+.answer{white-space:pre-wrap}

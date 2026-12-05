@@ -1,0 +1,351 @@
+/* Extra rules for the Onboarding screens that src/styles/hv.css (generated) does not have.
+   Same design language as new screens/onboarding.html. */
+
+/* toolbar select with its visible label in front */
+.lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.lbl > span {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+/* pill tabs whose items are links (hv.css styles only `.tabs button`) */
+.linkTabs a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #756b88;
+  border-radius: 9px;
+  white-space: nowrap;
+  transition: color 0.25s, background 0.25s, box-shadow 0.25s;
+}
+.linkTabs a:hover { color: var(--purple); }
+.linkTabs a.on {
+  color: var(--purple);
+  background: #fff;
+  box-shadow: 0 2px 6px #33265b14;
+}
+
+/* table helpers */
+.trunc {
+  max-width: 12rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.muted { color: var(--muted); }
+
+/* checklist tiles (candidate onboarding checklist modal) */
+.ckl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 8px;
+  list-style: none;
+}
+.ckl label {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  height: 100%;
+  border: 1px solid #f0edf7;
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.ckl label:hover { background: #faf8ff; }
+.ckl label.done { border-color: #a7f3d0; background: #ecfdf580; }
+.ckl b { display: block; font-size: 13px; font-weight: 600; }
+.ckl label.done b { color: var(--muted); text-decoration: line-through; }
+.ckl small { display: block; font-size: 11.5px; color: var(--muted); }
+.ckl small.late { color: var(--red); }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.stack > section > .eyebrow { display: block; margin-bottom: 8px; }
+
+/* field label inside `<label class="f">` (hv.css styles `.f label`, here the label is the wrapper) */
+.fl {
+  font-size: 12px;
+  font-weight: 600;
+  color: #344054;
+}
+.fl i {
+  color: var(--red);
+  font-style: normal;
+}
+.warn {
+  font-size: 11px;
+  color: var(--amber);
+}
+.four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 1000px) {
+  .four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .four { grid-template-columns: 1fr; }
+}
+.datePh {
+  position: absolute;
+  left: 36px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 13px;
+  color: var(--muted-2);
+  pointer-events: none;
+}
+
+/* read-only detail blocks (group detail modal) */
+.box {
+  border: 1px solid #f0edf7;
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.box > header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  margin-bottom: 12px;
+}
+.box > header small { font-size: 11px; color: var(--muted-2); }
+.kv {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px 20px;
+}
+.kv dt { font-size: 12px; font-weight: 600; color: var(--muted); }
+.kv dd { margin-top: 4px; font-size: 13px; font-weight: 600; overflow-wrap: anywhere; }
+.kv dd.ph { font-weight: 400; color: var(--muted-2); }
+.pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.people > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #f0edf7;
+  background: #fcfbff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+.people b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
+.people em { font-style: normal; color: var(--purple); font-weight: 500; }
+
+/* full-width preview strip (group form) */
+.preview {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--purple-line);
+  border-radius: var(--r);
+  background: linear-gradient(90deg, #f7f3ff, #eef2ff);
+}
+.preview > .ttl { display: flex; align-items: center; gap: 10px; }
+.preview > .ttl h3 { font-size: 15px; font-weight: 700; }
+.preview dl {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px 20px;
+  border-left: 1px solid var(--purple-line);
+  padding-left: 20px;
+}
+.preview dt { font-size: 10.5px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: #7b8295; }
+.preview dd { margin-top: 3px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.preview :global(.sq) { background: #fff; box-shadow: 0 2px 6px #33265b14; }
+
+/* numbered step tabs */
+.stepNo {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+  background: #ece8f6;
+  color: #756b88;
+}
+.stepOn { background: var(--purple); color: #fff; }
+
+.span2 { grid-column: span 2; }
+@media (max-width: 760px) { .span2 { grid-column: auto; } }
+.flip { transform: rotate(180deg); }
+
+/* template cards grid */
+.tplGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+}
+
+/* template card */
+.tpl { display: flex; flex-direction: column; gap: 10px; }
+.tplTop { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.tplTitle { font-size: 15px; font-weight: 700; letter-spacing: -0.2px; line-height: 1.35; }
+.tplDesc {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tplBy { font-size: 12px; color: var(--muted); }
+.tplBy b { color: var(--ink); font-weight: 600; }
+.tags { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.tags > * { flex: none; }
+.tplFt { display: flex; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid #f0edf7; }
+.menu {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  z-index: 20;
+  margin-top: 4px;
+  min-width: 11rem;
+  background: #fff;
+  border: 1px solid #ececf2;
+  border-radius: 12px;
+  box-shadow: var(--sh-2);
+  padding: 6px;
+}
+.menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  text-align: left;
+}
+.menu button:hover { background: var(--purple-soft); color: var(--purple); }
+
+/* template preview stages */
+.stages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.stages > div { border: 1px solid #f0edf7; border-radius: 14px; padding: 12px 14px; }
+.stages .stNo {
+  display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--purple-soft); color: var(--purple); font-size: 10px; font-weight: 700; flex: none;
+}
+.stages ol { margin-top: 4px; padding-left: 20px; font-size: 12.5px; color: var(--ink-2); display: grid; gap: 2px; }
+
+/* template form: do's / don'ts strip */
+.guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+  padding: 16px 20px;
+  border-top: 1px solid #f0edf7;
+  background: linear-gradient(90deg, #f7f3ff, #eef2ff);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.guide > section { background: #ffffffb3; border-radius: 14px; padding: 12px 16px; }
+.guide h2 { display: flex; align-items: center; gap: 8px; }
+.guide ol { margin-top: 8px; padding-left: 20px; display: grid; gap: 6px; }
+.guide li::marker { font-weight: 600; color: var(--ink); }
+.dotMark { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+/* process timeline (template form) */
+.tline { display: flex; align-items: flex-start; overflow-x: auto; padding-bottom: 4px; }
+.tline > button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 4px;
+  flex: none;
+  border-radius: 10px;
+}
+.tline > button b { margin-top: 8px; max-width: 9rem; font-size: 13px; font-weight: 600; }
+.tline > button small, .stageTiles small {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.tline small i, .stageTiles small i { width: 6px; height: 6px; border-radius: 50%; background: var(--purple-dot); }
+.tDot {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #ece8f6;
+  background: var(--purple-soft);
+  color: var(--purple);
+  font-weight: 700;
+  transition: background 0.3s, border-color 0.3s, color 0.3s, transform 0.4s var(--ease);
+}
+.tline > button:hover .tDot { border-color: var(--ac-lighter,#c4b5fd); transform: translateY(-2px); }
+.tOn .tDot { background: var(--purple); border-color: var(--purple); color: #fff; box-shadow: 0 6px 14px -6px color-mix(in srgb,var(--ac,#7c3aed) 66.7%,transparent); }
+.tOn b { color: var(--purple); }
+.tBar { flex: 1; min-width: 40px; height: 3px; margin: 19px 8px 0; border-radius: 3px; background: #ece8f6; }
+
+/* stage + task tiles */
+.stageTiles, .taskTiles {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.stageTiles button {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  border: 1px solid #f0edf7;
+  border-radius: 12px;
+  padding: 10px 14px;
+  transition: background 0.2s, border-color 0.2s, transform 0.3s var(--ease);
+}
+.stageTiles button:hover { background: #faf8ff; transform: translateY(-2px); }
+.stageTiles b { font-weight: 600; }
+.stageTiles button.tileOn { border-color: var(--purple-line); box-shadow: inset 3px 0 0 var(--purple); background: #f7f3ff; }
+.taskTiles { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.taskTiles li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid #f0edf7;
+  border-radius: 12px;
+  padding: 10px 14px;
+  transition: background 0.2s;
+}
+.taskTiles li:hover { background: #faf8ff; }
+.taskTiles b { font-weight: 600; }
+.taskTiles small { font-size: 11.5px; color: var(--muted); }

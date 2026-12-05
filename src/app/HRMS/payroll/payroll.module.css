@@ -1,0 +1,82 @@
+/* Salary structure builder: the component rows and details the prototype's payroll rules
+   (hv.css, data-page="payroll") do not cover. Page, cards, tiles (.bk) and the breakdown table (.bt)
+   use the prototype classes directly. */
+
+.fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.pre { white-space: pre-line; }
+.muted { color: var(--muted); font-size: 11.5px; }
+.saved { flex-wrap: wrap; }
+.savedLabel { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+.savedBtn { max-width: 340px; }
+.savedBtn span { overflow: hidden; text-overflow: ellipsis; }
+.line { font-size: 12px; color: var(--muted); margin-top: 12px !important; }
+.line strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+.tile { min-width: 0; }
+.tile b { overflow-wrap: anywhere; }
+
+/* ---------- Components ---------- */
+.compHead, .compRow {
+  display: grid; gap: 10px; align-items: center;
+  grid-template-columns: 44px minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1.35fr) minmax(0, 1.2fr) minmax(0, 1.1fr) minmax(112px, .9fr) 96px;
+}
+.compHead { padding: 0 12px 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; color: var(--head-ink); text-transform: uppercase; }
+.compHead > :nth-last-child(2) { text-align: right; }
+.comp { border: 1px solid #f0edf7; border-radius: 12px; padding: 10px 12px; transition: background .25s, opacity .3s, transform .3s var(--ease); animation: compIn .45s var(--ease) both; }
+.comp + .comp { margin-top: 8px; }
+.comp:hover { background: #fcfaff; transform: translateX(2px); }
+.compOff { opacity: .45; }
+@keyframes compIn { from { opacity: 0; transform: translateY(8px); } }
+.cell { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cell :global(.input) { width: 100%; height: 34px; font-size: 12px; padding: 0 8px; }
+.cell input[readonly] { background: #f4f5f8; color: #667085; }
+/* Each cell keeps its own label for assistive technology; the column heads show it visually on wide screens. */
+.cellLabel { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.toggleCell { align-items: flex-start; }
+.toggle { appearance: none; -webkit-appearance: none; width: 40px; height: 22px; border-radius: 20px; background: #e4e2ec; position: relative; cursor: pointer; transition: background .3s; margin: 0; flex: none; }
+.toggle::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px #0003; transition: transform .35s var(--ease); }
+.toggle:checked { background: var(--purple); }
+.toggle:checked::after { transform: translateX(18px); }
+.toggle:focus-visible { outline: 3px solid #b9a3f3; outline-offset: 2px; }
+.amt { text-align: right; font-weight: 700; font-size: 12.5px; font-variant-numeric: tabular-nums; border-radius: 8px; padding: 2px 4px; }
+.amt small { display: block; font-weight: 500; color: var(--muted); font-size: 10.5px; }
+.ctl { display: flex; justify-content: flex-end; gap: 2px; }
+.icon:disabled { opacity: .35; cursor: not-allowed; transform: none; }
+.more { margin-top: 8px; font-size: 12px; }
+.more summary { cursor: pointer; color: var(--purple); font-weight: 600; width: max-content; max-width: 100%; }
+.moreGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px 12px; margin-top: 10px; padding: 12px; border-radius: 12px; background: #faf8ff; border: 1px solid var(--ac-soft-2,#f0ebfb); }
+.moreGrid > label { display: flex; flex-direction: column; gap: 4px; font-size: 11.5px; font-weight: 600; color: #344054; min-width: 0; }
+.moreGrid :global(.input) { width: 100%; height: 34px; font-size: 12px; padding: 0 8px; font-weight: 400; }
+.moreGrid > .checkCell { flex-direction: row; align-items: center; gap: 8px; min-height: 34px; align-self: end; }
+.formulaUsed { grid-column: auto / -1; align-self: end; font-size: 11.5px; color: var(--muted); min-height: 34px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+.formulaUsed code { background: #fff; border: 1px solid #ece7f7; border-radius: 6px; padding: 2px 6px; color: var(--ac-deep,#4c1d95); font-size: 11.5px; overflow-wrap: anywhere; }
+.compFoot { display: flex; align-items: center; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+.problems { margin: 14px 0 0; padding: 12px 14px; border-radius: 12px; border: 1px solid #fecaca; background: #fef2f2; color: #991b1b; font-size: 12.5px; list-style: none; display: grid; gap: 4px; }
+.saveRow { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; border-top: 1px solid var(--line); margin-top: 16px; padding-top: 16px; }
+.saveRow > :global(.f) { flex: 1 1 360px; }
+.saveHint { font-size: 11.5px; color: var(--muted); flex: 0 1 260px; padding-bottom: 10px; }
+
+/* ---------- Breakdown table ---------- */
+.star { font-size: 11px; color: var(--muted-2); }
+.notes { display: grid; gap: 4px; padding: 12px 20px 16px; font-size: 11.5px; color: var(--muted); border-top: 1px solid #f0eef6; }
+.warn { color: var(--amber); font-weight: 600; }
+
+@media (max-width: 1280px) {
+  .compHead { display: none; }
+  .compRow { grid-template-columns: 44px repeat(4, minmax(0, 1fr)); align-items: end; }
+  .compRow > .toggleCell { grid-row: span 2; align-self: start; padding-top: 24px; }
+  .compRow > .ctl { grid-column: 5; grid-row: 1; }
+  .cellLabel { position: static; width: auto; height: auto; overflow: visible; clip: auto; font-size: 11px; font-weight: 600; color: #667085; }
+  .amt { text-align: left; align-self: end; padding-bottom: 6px; }
+}
+@media (max-width: 1100px) {
+  .moreGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .compRow { grid-template-columns: 44px repeat(2, minmax(0, 1fr)); }
+  .compRow > .ctl { grid-column: 1 / -1; grid-row: auto; }
+  .moreGrid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .comp { animation: none; }
+  .comp:hover { transform: none; }
+}

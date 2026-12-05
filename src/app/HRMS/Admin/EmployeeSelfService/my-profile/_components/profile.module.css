@@ -1,0 +1,20 @@
+/* My profile extras that hv.css lacks (photo avatar with hover overlay, profile head row). */
+
+.head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid #f0eef6; }
+.head h2 { font-size: 18px; font-weight: 700; letter-spacing: -.3px; }
+.head p { font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+
+.photo { position: relative; width: 72px; height: 72px; flex: none; }
+.photoBtn { position: relative; width: 72px; height: 72px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; background: var(--logo-grad); color: #fff; font-size: 22px; font-weight: 700; box-shadow: 0 0 0 4px var(--purple-soft); cursor: pointer; transition: box-shadow .25s; }
+.photoBtn:hover, .photoBtn:focus-visible { box-shadow: 0 0 0 4px var(--purple-line); outline: 0; }
+.photoBtn:disabled { opacity: .8; cursor: default; }
+.photoBtn img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.overlay { position: absolute; inset: auto 0 0 0; display: flex; align-items: center; justify-content: center; gap: 4px; padding: 4px 0 6px; background: #17203399; color: #fff; font-size: 10.5px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.photoBtn:hover .overlay, .photoBtn:focus-visible .overlay, .photoBtn:disabled .overlay { opacity: 1; }
+.remove { position: absolute; right: -4px; bottom: -4px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 1px solid var(--line-2); color: var(--muted); box-shadow: var(--sh); transition: color .2s, border-color .2s; }
+.remove:hover { color: var(--red); border-color: #fecaca; }
+.remove svg { width: 13px; height: 13px; }
+.hidden { display: none; }
+
+/* Read-only inputs look like data, not editable fields. */
+.readonly { background: #faf9fd !important; cursor: default; }

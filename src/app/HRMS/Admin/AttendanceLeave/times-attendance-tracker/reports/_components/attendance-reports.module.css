@@ -1,0 +1,10 @@
+/* Attendance reports: small additions to the prototype classes (hv.css). */
+.chart { height: 320px; width: 100%; min-width: 0; }
+.back { transform: rotate(180deg); }
+.flip { transform: rotate(180deg); }
+.delta { display: flex; align-items: center; gap: 4px; font-weight: 600 !important; }
+.up { color: var(--green) !important; }
+.down { color: var(--red) !important; }
+.range { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--ink); }
+.range svg { width: 16px; height: 16px; color: var(--purple); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

@@ -1,0 +1,16 @@
+/* Additions to the prototype styles (src/styles/hv.css, .hv[data-page="applicants"]) for the React applicants workspace. */
+
+/* The match drawer and its scrim are mounted already open, so they animate in on mount instead of via a class change. */
+.drawer{animation:slideIn .5s cubic-bezier(.22,1,.36,1) backwards;outline:0}
+.scrim{animation:fadeIn .3s ease backwards}
+@keyframes slideIn{from{transform:translateX(112%)}}
+@keyframes fadeIn{from{opacity:0}}
+
+/* Results refresh in place while filters change. */
+.busy{opacity:.6;transition:opacity .2s}
+
+/* Active pagination / shortlist states that the prototype drew with inline JS. */
+.starOn{color:#f59e0b!important}
+.starOn svg{fill:currentColor}
+
+@media(prefers-reduced-motion:reduce){.drawer,.scrim{animation:none}}

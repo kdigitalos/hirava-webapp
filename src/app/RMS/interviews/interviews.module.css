@@ -1,0 +1,5 @@
+/* The shared job filter panel inside the prototype's "Filters" disclosure: drop its fixed height and frame,
+   and lay the four filter groups out side by side like the prototype's .fg grid. */
+.fltBody { padding: 4px 8px 12px; }
+.fltBody > div { height: auto !important; border: 0 !important; box-shadow: none !important; background: transparent !important; }
+.fltBody > div > div:nth-of-type(2) { max-height: none !important; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
